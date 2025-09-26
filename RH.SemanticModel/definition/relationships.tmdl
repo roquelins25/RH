@@ -1,0 +1,4 @@
+relationship db00571b-ed5c-4397-da96-7377641de688
+	fromColumn: usu_vbRH.data_lancamento
+	toColumn: 'CALENDARIO DAX'.Date
+

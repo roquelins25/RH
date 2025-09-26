@@ -1,0 +1,61 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 1
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 442,
+            "y": 121
+          },
+          "nodeIndex": "usu_vbRH",
+          "nodeLineageTag": "a4c2335e-0e81-45f2-8cc2-f286b8111fe4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 954,
+            "y": 93
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "1192f89c-c2be-4a7f-b804-a0eb62b591b8",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 63,
+            "y": 459
+          },
+          "nodeIndex": "CALENDARIO DAX",
+          "nodeLineageTag": "896abf7f-c1e1-4d4c-8bbd-ef1947da747d",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}
