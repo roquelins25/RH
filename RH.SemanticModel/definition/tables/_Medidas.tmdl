@@ -29,18 +29,23 @@ table _Medidas
 			RETURN
 			vDRE
 			```
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
 		lineageTag: 32221fd8-43f2-41cf-aaee-048776f9e002
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
-	measure '$ Valor Grafic Total' =
+	measure '$ Valor Grafic Total' = ```
 			
+			VAR vCALC = 
 			CALCULATE(
 			    [Valor Geral],
 			    Conexao[codlv1] = 1004 )
+			RETURN
+			vCALC
+			```
 		lineageTag: ff82c1be-81d6-447a-b955-8d17eb5cebd5
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		formatStringDefinition = fxRotuloGrfc( SELECTEDMEASURE() )
 
 	measure '$ Valor Grafic Proventos' =
 			
@@ -49,7 +54,7 @@ table _Medidas
 			    Conexao[codlv1] = 1001 )
 		lineageTag: 72222e57-265a-4b76-9eaf-1da1d17761ac
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		formatStringDefinition = fxRotuloGrfc( SELECTEDMEASURE() )
 
 	measure 'SubTitulo Grafic' =
 			
@@ -58,12 +63,33 @@ table _Medidas
 
 	measure '$ Valor Grafic Recisoes' =
 			
+			VAR vCALC =
 			CALCULATE(
 			    [Valor Geral],
 			    Conexao[codlv1] = 1006 )
+			RETURN
+			vCALC
 		lineageTag: acb1edaf-7b88-45f5-a0a6-c4f1b023cae2
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		formatStringDefinition =
+				VAR vSELECT = SELECTEDMEASURE()
+				RETURN
+				fxRotuloGrfc( vSELECT )
+
+	measure Medida =
+			
+			CALCULATE(
+			    [Valor Geral],
+			    Conexao[codlv1] = 1001 )
+		lineageTag: eb5f4868-abf1-4e6e-b30f-8e52e1a3b053
+
+		formatStringDefinition = fxRotuloGrfc( [$ Valor Grafic Proventos] )
+
+	measure 'Col Blank' =
+			
+			BLANK()
+		formatString: 0
+		lineageTag: 2a4182ea-fef8-4256-8d35-b5f05e508905
 
 	partition _Medidas = m
 		mode: import

@@ -33,6 +33,7 @@ table 'CALENDARIO DAX'
 		summarizeBy: none
 		isNameInferred
 		sourceColumn: [Nome do Mês]
+		sortByColumn: Mês
 
 		annotation SummarizationSetBy = Automatic
 

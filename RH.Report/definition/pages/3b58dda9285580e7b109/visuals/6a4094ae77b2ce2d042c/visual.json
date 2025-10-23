@@ -3,10 +3,10 @@
   "name": "6a4094ae77b2ce2d042c",
   "position": {
     "x": 0,
-    "y": 0,
+    "y": 266.59949622166243,
     "z": 9,
-    "height": 720.17582417582423,
-    "width": 260.68864468864467
+    "height": 453.40050377833751,
+    "width": 178.63979848866498
   },
   "visual": {
     "visualType": "slicer",
@@ -165,76 +165,28 @@
                 "Where": [
                   {
                     "Condition": {
-                      "And": {
-                        "Left": {
-                          "In": {
-                            "Expressions": [
-                              {
-                                "Column": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Source": "u"
-                                    }
-                                  },
-                                  "Property": "Fantasia_Empresa"
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "u"
                                 }
-                              }
-                            ],
-                            "Values": [
-                              [
-                                {
-                                  "Literal": {
-                                    "Value": "'Iana MG'"
-                                  }
-                                }
-                              ]
-                            ]
-                          }
-                        },
-                        "Right": {
-                          "Not": {
-                            "Expression": {
-                              "In": {
-                                "Expressions": [
-                                  {
-                                    "Column": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Source": "u"
-                                        }
-                                      },
-                                      "Property": "Fantasia_Empresa"
-                                    }
-                                  },
-                                  {
-                                    "Column": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Source": "u"
-                                        }
-                                      },
-                                      "Property": "Sigla_FIlial"
-                                    }
-                                  }
-                                ],
-                                "Values": [
-                                  [
-                                    {
-                                      "Literal": {
-                                        "Value": "'Iana MG'"
-                                      }
-                                    },
-                                    {
-                                      "Literal": {
-                                        "Value": "'Iana Adubos'"
-                                      }
-                                    }
-                                  ]
-                                ]
-                              }
+                              },
+                              "Property": "Fantasia_Empresa"
                             }
                           }
-                        }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "'Stragliott'"
+                              }
+                            }
+                          ]
+                        ]
                       }
                     },
                     "Annotations": {
@@ -249,16 +201,6 @@
                               },
                               "Property": "Fantasia_Empresa"
                             }
-                          },
-                          {
-                            "Column": {
-                              "Expression": {
-                                "SourceRef": {
-                                  "Entity": "USU_VBFilial"
-                                }
-                              },
-                              "Property": "Sigla_FIlial"
-                            }
                           }
                         ],
                         "decomposedIdentities": {
@@ -268,27 +210,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "'Iana MG'"
-                                    }
-                                  }
-                                ]
-                              }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'Iana MG'"
-                                    }
-                                  }
-                                ]
-                              },
-                              {
-                                "1": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'Iana Adubos'"
+                                      "Value": "'Stragliott'"
                                     }
                                   }
                                 ]
@@ -307,28 +229,12 @@
                                   "Property": "Fantasia_Empresa"
                                 }
                               }
-                            },
-                            {
-                              "value": {
-                                "Column": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Entity": "USU_VBFilial"
-                                    }
-                                  },
-                                  "Property": "Sigla_FIlial"
-                                }
-                              }
                             }
                           ]
                         },
                         "valueMap": [
                           {
-                            "0": "Iana MG"
-                          },
-                          {
-                            "0": "Iana MG",
-                            "1": "Iana Adubos"
+                            "0": "Stragliott"
                           }
                         ]
                       }

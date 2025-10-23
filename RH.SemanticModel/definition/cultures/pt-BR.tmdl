@@ -1632,6 +1632,16 @@ cultureInfo pt-BR
 			            "State": "Generated",
 			            "Weight": 0.99
 			          }
+			        },
+			        {
+			          "Selecao": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -2400,55 +2410,173 @@ cultureInfo pt-BR
 			          }
 			        }
 			      ]
-			    }
-			  },
-			  "Relationships": {
-			    "usu_vb_RH_has_usu_vbcnvfil": {
-			      "Binding": {
-			        "ConceptualEntity": "usu_vbRH"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "usu_vb_RH": {
-			          "Target": {
-			            "Entity": "usu_vb_RH"
-			          }
-			        },
-			        "usu_vbcnvfil": {
-			          "Target": {
-			            "Entity": "usu_vbcnvfil"
-			          }
+			    },
+			    "entity__medida.medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Medida"
 			        }
 			      },
-			      "Phrasings": [
+			      "State": "Generated",
+			      "Terms": [
 			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "usu_vb_RH"
-			            },
-			            "Object": {
-			              "Role": "usu_vbcnvfil"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "usu_vb_RH_have_usu_vbcnvfils"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "usu_vbcnvfil"
-			            },
-			            "Object": {
-			              "Role": "usu_vb_RH"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "usu_vbcnvfils_have_usu_vb_RH"
+			          "medida": {
+			            "State": "Generated"
+			          }
 			        }
 			      ]
 			    },
+			    "entity__medida.entity___valor_grafic_total_FormatString": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "_$ Valor Grafic Total FormatString"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "_$ valor grafic total FormatString": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.entity___valor_grafic_proventos_FormatString": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "_$ Valor Grafic Proventos FormatString"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "_$ valor grafic proventos FormatString": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.entity___valor_grafic_recisoes_FormatString": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "_$ Valor Grafic Recisoes FormatString"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "_$ valor grafic recisoes FormatString": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.entity__medida_FormatString": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "_Medida FormatString"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "_medida FormatString": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.col_blank": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Col Blank"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "col blank": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "blank": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "absolute": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "straight-out": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "uncomprehending": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "empty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          ".": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
 			    "usu_vb_RH_has_calendario_dax": {
 			      "Binding": {
 			        "ConceptualEntity": "usu_vbRH"
@@ -2492,6 +2620,105 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "calendario_dax_have_usu_vb_RH"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_col_blank": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.col_blank": {
+			          "Target": {
+			            "Entity": "entity__medida.col_blank"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.col_blank"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_col_blank"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_medida": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.medida": {
+			          "Target": {
+			            "Entity": "entity__medida.medida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.medida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_medida"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_medida": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.medida": {
+			          "Target": {
+			            "Entity": "entity__medida.medida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.medida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_medida"
 			        }
 			      ]
 			    },
@@ -5238,6 +5465,52 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "usu_vb_RH_have_origems"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_usu_vbcnvfil": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "usu_vbcnvfil": {
+			          "Target": {
+			            "Entity": "usu_vbcnvfil"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "usu_vbcnvfil"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_usu_vbcnvfils"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vbcnvfil"
+			            },
+			            "Object": {
+			              "Role": "usu_vb_RH"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vbcnvfils_have_usu_vb_RH"
 			        }
 			      ]
 			    },
