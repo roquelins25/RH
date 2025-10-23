@@ -1,0 +1,83 @@
+table Conexao
+	lineageTag: c69316c1-bfde-4a5e-bb2b-fde35456b847
+
+	column Tipo
+		dataType: string
+		lineageTag: 97a9794b-187a-4c29-82ff-b730a5e93af5
+		summarizeBy: none
+		sourceColumn: Tipo
+		sortByColumn: CodTipo
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column lv1
+		dataType: string
+		lineageTag: c839a447-628a-406e-8dc4-a6ba179450e7
+		summarizeBy: none
+		sourceColumn: lv1
+		sortByColumn: codlv1
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column codlv1
+		dataType: int64
+		formatString: 0
+		lineageTag: e771c554-28ce-4cd5-b2e2-5bd9827ceed2
+		summarizeBy: none
+		sourceColumn: codlv1
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodTipo
+		dataType: int64
+		formatString: 0
+		lineageTag: e21a26b9-9f04-4851-abc2-4fa3c214d57d
+		summarizeBy: none
+		sourceColumn: CodTipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column SubT
+		dataType: string
+		lineageTag: 7eb6a131-a217-42a2-ad8e-cd7c66023e91
+		summarizeBy: none
+		sourceColumn: SubT
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'cod.conta'
+		dataType: string
+		lineageTag: 8643ec02-005d-4f9d-9df7-de883ae85bf2
+		summarizeBy: none
+		sourceColumn: cod.conta
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'descr. Conta'
+		dataType: string
+		lineageTag: 957907f1-591c-447d-b4ad-8366504c303b
+		summarizeBy: none
+		sourceColumn: descr. Conta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Conexao = m
+		mode: import
+		queryGroup: Dimensões
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("\\192.168.5.17\setores\TI\BI\Excel\RH.xlsx"), null, true),
+				    Planilha1_Sheet = Fonte{[Item="Planilha1",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Planilha1_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"Tipo", type text}, {"CodTipo", Int64.Type}, {"descr. Conta", type text}, {"cod.conta", type text}, {"SubT", type text}, {"lv1", type text}, {"codlv1", Int64.Type}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -6,15 +6,26 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
+queryGroup Dimensões
+
+	annotation PBI_QueryGroupOrder = 0
+
+queryGroup Fatos
+
+	annotation PBI_QueryGroupOrder = 1
+
 annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop"]
 
-annotation PBI_QueryOrder = ["usu_vbRH","_Medidas"]
+annotation PBI_QueryOrder = ["usu_vbRH","_Medidas","Conexao","usu_vbcnvfil","USU_VBFilial"]
 
 ref table usu_vbRH
 ref table _Medidas
 ref table 'CALENDARIO DAX'
+ref table Conexao
+ref table usu_vbcnvfil
+ref table USU_VBFilial
 
 ref cultureInfo pt-BR
 

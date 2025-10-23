@@ -83,6 +83,7 @@ table 'CALENDARIO DAX'
 		summarizeBy: none
 		isNameInferred
 		sourceColumn: [Ano-Mes]
+		sortByColumn: AnoMesOrdem
 
 		annotation SummarizationSetBy = Automatic
 

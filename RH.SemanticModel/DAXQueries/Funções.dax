@@ -1,0 +1,10 @@
+DEFINE
+// FxTituloGraficos
+    FUNCTION fxRotuloGrfc =
+        ( amount : NUMERIC ) =>
+        SWITCH(
+            TRUE(),
+            amount >= 1000000, FORMAT(amount, "R$ #,#0,,.00M;R$ -#,#0,,.00M"),
+            amount >= 1000, FORMAT(amount,"R$ #,#0,.00K;R$ -#,#0,.00K"),
+            FORMAT(amount,"R$ #,#0.00;R$ -#,#0.00" ))
+

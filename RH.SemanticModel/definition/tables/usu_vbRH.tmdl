@@ -244,17 +244,64 @@ table usu_vbRH
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'Cod. Conta Nv.1'
+		dataType: string
+		lineageTag: bd87f528-7eb6-4830-88bf-1857ce66f5b7
+		summarizeBy: none
+		sourceColumn: Cod. Conta Nv.1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cod. Conta Nv.2'
+		dataType: string
+		lineageTag: 698800e7-a271-44ac-bfa5-4082c1c2efd8
+		summarizeBy: none
+		sourceColumn: Cod. Conta Nv.2
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cod. Conta Nv.3'
+		dataType: string
+		lineageTag: 2fbc4f92-5987-4f5d-92fe-6b8c4e1ff93d
+		summarizeBy: none
+		sourceColumn: Cod. Conta Nv.3
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cod. Conta Nv.4'
+		dataType: string
+		lineageTag: 98651659-5daf-4e65-9092-cb0411172791
+		summarizeBy: none
+		sourceColumn: Cod. Conta Nv.4
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cod. Conta Nv.5'
+		dataType: string
+		lineageTag: 25a054ec-2360-4802-a0a3-8185d24a3aa2
+		summarizeBy: none
+		sourceColumn: Cod. Conta Nv.5
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_EmpFil
+		dataType: string
+		lineageTag: cd4a2b69-971a-4412-ad64-691605ffeaf3
+		summarizeBy: none
+		sourceColumn: ID_EmpFil
+
+		annotation SummarizationSetBy = Automatic
+
 	partition usu_vbRH = m
 		mode: import
+		queryGroup: Fatos
 		source =
 				let
-				    Fonte = PowerPlatform.Dataflows(null),
-				    Workspaces = Fonte{[Id="Workspaces"]}[Data],
-				    #"599a4655-03c6-442c-a425-a47d476d3c76" = Workspaces{[workspaceId="599a4655-03c6-442c-a425-a47d476d3c76"]}[Data],
-				    #"4cd45229-b51b-4fa3-a1c5-cac0a661c06d" = #"599a4655-03c6-442c-a425-a47d476d3c76"{[dataflowId="4cd45229-b51b-4fa3-a1c5-cac0a661c06d"]}[Data],
-				    usu_vbRH_ = #"4cd45229-b51b-4fa3-a1c5-cac0a661c06d"{[entity="usu_vbRH",version=""]}[Data]
+				    Fonte = Sql.Database("192.168.5.13", "sapiens"),
+				    dbo_usu_vbRH = Fonte{[Schema="dbo",Item="usu_vbRH"]}[Data],
+				    #"Coluna Mesclada Inserida" = Table.AddColumn(dbo_usu_vbRH, "ID_EmpFil", each Text.Combine({Text.From([empresa], "pt-BR"), Text.From([filial], "pt-BR")}, "_"), type text)
 				in
-				    usu_vbRH_
+				    #"Coluna Mesclada Inserida"
 
 	annotation PBI_NavigationStepName = Navegação
 

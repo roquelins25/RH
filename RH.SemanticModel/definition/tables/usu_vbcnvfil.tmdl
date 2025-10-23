@@ -1,0 +1,44 @@
+table usu_vbcnvfil
+	lineageTag: 57c7a77b-82fe-464a-8ad1-d3fd54f4a393
+
+	column EmpOri
+		dataType: string
+		lineageTag: f3001ab1-25bf-4483-97ec-b49cf404ec1b
+		summarizeBy: none
+		sourceColumn: EmpOri
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmpNov
+		dataType: string
+		lineageTag: 5f070eba-7c14-4550-9b12-2228483749de
+		summarizeBy: none
+		sourceColumn: EmpNov
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmpRH
+		dataType: string
+		lineageTag: 66848b51-3149-469a-a30a-48c90e11dcaf
+		summarizeBy: none
+		sourceColumn: EmpRH
+
+		annotation SummarizationSetBy = Automatic
+
+	partition usu_vbcnvfil = m
+		mode: import
+		queryGroup: Dimensões
+		source =
+				let
+				    Fonte = PowerPlatform.Dataflows(null),
+				    Workspaces = Fonte{[Id="Workspaces"]}[Data],
+				    #"599a4655-03c6-442c-a425-a47d476d3c76" = Workspaces{[workspaceId="599a4655-03c6-442c-a425-a47d476d3c76"]}[Data],
+				    #"bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e" = #"599a4655-03c6-442c-a425-a47d476d3c76"{[dataflowId="bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e"]}[Data],
+				    usu_vbcnvfil_ = #"bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e"{[entity="usu_vbcnvfil",version=""]}[Data]
+				in
+				    usu_vbcnvfil_
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

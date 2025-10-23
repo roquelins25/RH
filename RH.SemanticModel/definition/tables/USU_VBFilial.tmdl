@@ -1,0 +1,180 @@
+table USU_VBFilial
+	lineageTag: 1059bf13-b022-4063-bc30-2283036d804f
+
+	column Empresa
+		dataType: int64
+		formatString: 0
+		lineageTag: 9655fb32-b1d5-4aee-b646-d7e71cc3b22c
+		summarizeBy: none
+		sourceColumn: Empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column Razao_Empresa
+		dataType: string
+		lineageTag: f714bb11-6924-407c-a34e-1216a536fb3c
+		summarizeBy: none
+		sourceColumn: Razao_Empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fantasia_Empresa
+		dataType: string
+		lineageTag: 85e778bc-9280-4f33-907c-5cf2fbdea99e
+		summarizeBy: none
+		sourceColumn: Fantasia_Empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column Filial
+		dataType: int64
+		formatString: 0
+		lineageTag: 9727a8a1-a209-452f-b4aa-78c61af1de6a
+		summarizeBy: none
+		sourceColumn: Filial
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nome_Filial
+		dataType: string
+		lineageTag: b6643d6b-fc9f-4a1b-8aed-ac943143baee
+		summarizeBy: none
+		sourceColumn: Nome_Filial
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sigla_FIlial
+		dataType: string
+		lineageTag: 2dd156c2-20ab-4d11-937f-197636e3c526
+		summarizeBy: none
+		sourceColumn: Sigla_FIlial
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Emp_Fil
+		dataType: string
+		lineageTag: d56f32d5-382a-438f-917e-64c05a2e33d8
+		summarizeBy: none
+		sourceColumn: ID_Emp_Fil
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodNomeEmp
+		dataType: string
+		lineageTag: 534093e4-005b-4b32-a558-a4bee2ce73bf
+		summarizeBy: none
+		sourceColumn: CodNomeEmp
+
+		annotation SummarizationSetBy = Automatic
+
+	column cepfil
+		dataType: int64
+		formatString: 0
+		lineageTag: fc600d48-67d7-467b-b725-039471dd5b96
+		summarizeBy: none
+		sourceColumn: cepfil
+
+		annotation SummarizationSetBy = Automatic
+
+	column endfil
+		dataType: string
+		lineageTag: 99558b57-b503-4ac8-82a3-5324127270cc
+		summarizeBy: none
+		sourceColumn: endfil
+
+		annotation SummarizationSetBy = Automatic
+
+	column baifil
+		dataType: string
+		lineageTag: 2056ee32-588c-4b31-9f98-3ec85a09e47c
+		summarizeBy: none
+		sourceColumn: baifil
+
+		annotation SummarizationSetBy = Automatic
+
+	column cidfil
+		dataType: string
+		lineageTag: 24f33d45-5a59-4b6d-94aa-f5d9e2a3ddaa
+		summarizeBy: none
+		sourceColumn: cidfil
+
+		annotation SummarizationSetBy = Automatic
+
+	column sigufs
+		dataType: string
+		lineageTag: a56dd3f4-826b-4fc8-85ac-4bacd726c0fa
+		summarizeBy: none
+		sourceColumn: sigufs
+
+		annotation SummarizationSetBy = Automatic
+
+	column nenfil
+		dataType: string
+		lineageTag: c460fe54-af24-4f3d-b5c4-5d7b74e319f1
+		summarizeBy: none
+		sourceColumn: nenfil
+
+		annotation SummarizationSetBy = Automatic
+
+	column usu_longitude
+		dataType: double
+		lineageTag: ff467936-5d3e-4655-9b48-1201548411a2
+		summarizeBy: none
+		sourceColumn: usu_longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column usu_latitude
+		dataType: double
+		lineageTag: f079914b-9c4e-4e83-851c-0f919c1d4705
+		summarizeBy: none
+		sourceColumn: usu_latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Cod_Classific
+		dataType: int64
+		formatString: 0
+		lineageTag: 977927c0-a909-4781-8c3e-432bf85ef52f
+		summarizeBy: none
+		sourceColumn: Cod_Classific
+
+		annotation SummarizationSetBy = Automatic
+
+	column Classific
+		dataType: string
+		lineageTag: 7e64bf95-c97e-4a59-a689-6024f04de98d
+		summarizeBy: none
+		sourceColumn: Classific
+
+		annotation SummarizationSetBy = Automatic
+
+	column lnklog
+		dataType: string
+		lineageTag: 84c3dd19-1302-4f8f-85b6-0c74539122b2
+		summarizeBy: none
+		sourceColumn: lnklog
+
+		annotation SummarizationSetBy = Automatic
+
+	partition USU_VBFilial = m
+		mode: import
+		queryGroup: Dimensões
+		source =
+				let
+				    Fonte = PowerPlatform.Dataflows(null),
+				    Workspaces = Fonte{[Id="Workspaces"]}[Data],
+				    #"599a4655-03c6-442c-a425-a47d476d3c76" = Workspaces{[workspaceId="599a4655-03c6-442c-a425-a47d476d3c76"]}[Data],
+				    #"bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e" = #"599a4655-03c6-442c-a425-a47d476d3c76"{[dataflowId="bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e"]}[Data],
+				    USU_VBFilial_ = #"bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e"{[entity="USU_VBFilial",version=""]}[Data]
+				in
+				    USU_VBFilial_
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

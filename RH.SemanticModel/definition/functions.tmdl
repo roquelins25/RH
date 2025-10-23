@@ -1,0 +1,11 @@
+function fxRotuloGrfc = ```
+		
+		        ( amount : NUMERIC ) =>
+		        SWITCH(
+		            TRUE(),
+		            amount >= 1000000, FORMAT(amount, "R$ #,#0,,.00M;R$ -#,#0,,.00M"),
+		            amount >= 1000, FORMAT(amount,"R$ #,#0,.00K;R$ -#,#0,.00K"),
+		            FORMAT(amount,"R$ #,#0.00;R$ -#,#0.00" ))
+		```
+	lineageTag: c8848d23-9782-4121-9a71-d64f0c607a6f
+

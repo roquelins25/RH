@@ -2,3 +2,15 @@ relationship db00571b-ed5c-4397-da96-7377641de688
 	fromColumn: usu_vbRH.data_lancamento
 	toColumn: 'CALENDARIO DAX'.Date
 
+relationship 68ac2a53-19b2-0acc-7a94-43e2cfa49084
+	fromColumn: usu_vbcnvfil.EmpNov
+	toColumn: USU_VBFilial.ID_Emp_Fil
+
+relationship 00fb1d32-aaf9-2bda-8669-9d0989124f98
+	fromColumn: usu_vbRH.ID_EmpFil
+	toColumn: usu_vbcnvfil.EmpOri
+
+relationship 9fc3ee02-43be-6807-9027-b79136729bea
+	fromColumn: usu_vbRH.'Cod. Conta Nv.5'
+	toColumn: Conexao.'cod.conta'
+
