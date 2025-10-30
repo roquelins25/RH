@@ -18,7 +18,7 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop"]
 
-annotation PBI_QueryOrder = ["usu_vbRH","_Medidas","Conexao","usu_vbcnvfil","USU_VBFilial"]
+annotation PBI_QueryOrder = ["usu_vbRH","USU_Vbrhcolab","_Medidas","Conexao","usu_vbcnvfil","USU_VBFilial"]
 
 ref table usu_vbRH
 ref table _Medidas
@@ -26,6 +26,7 @@ ref table 'CALENDARIO DAX'
 ref table Conexao
 ref table usu_vbcnvfil
 ref table USU_VBFilial
+ref table USU_Vbrhcolab
 
 ref cultureInfo pt-BR
 

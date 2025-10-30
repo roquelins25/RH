@@ -1,3 +1,4 @@
+/// Tabela com fatos e registro de pagamentos
 table usu_vbRH
 	lineageTag: a4c2335e-0e81-45f2-8cc2-f286b8111fe4
 
@@ -299,9 +300,10 @@ table usu_vbRH
 				let
 				    Fonte = Sql.Database("192.168.5.13", "sapiens"),
 				    dbo_usu_vbRH = Fonte{[Schema="dbo",Item="usu_vbRH"]}[Data],
-				    #"Coluna Mesclada Inserida" = Table.AddColumn(dbo_usu_vbRH, "ID_EmpFil", each Text.Combine({Text.From([empresa], "pt-BR"), Text.From([filial], "pt-BR")}, "_"), type text)
+				    #"Coluna Mesclada Inserida" = Table.AddColumn(dbo_usu_vbRH, "ID_EmpFil", each Text.Combine({Text.From([empresa], "pt-BR"), Text.From([filial], "pt-BR")}, "_"), type text),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Coluna Mesclada Inserida", each ([Origem] = "Contabilizado"))
 				in
-				    #"Coluna Mesclada Inserida"
+				    #"Linhas Filtradas"
 
 	annotation PBI_NavigationStepName = Navegação
 

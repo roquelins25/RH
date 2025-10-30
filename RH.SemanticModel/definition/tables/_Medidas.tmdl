@@ -3,17 +3,20 @@ table _Medidas
 
 	measure '$ Valor' =
 			
+			// Soma Geral da tabela, Buscando somente Contabilizados e retirado contas impertinentes que nao existe na tabela Conexão
 			CALCULATE(
 			    SUM( usu_vbRH[Valor] ),
 			    usu_vbRH[Origem] = "Contabilizado",
 			    NOT( ISBLANK( Conexao[cod.conta] ) )
 			)
+		displayFolder: Valor Geral
 		lineageTag: 364863d5-4fd9-4439-a90b-5211802a143c
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Valor Geral' = ```
 			
+			// Valor Geral Estilo DRE da Tabela - Utiliza a Medida [ Valor ] 
 			VAR vDRE = 
 			    SWITCH(
 			        SELECTEDVALUE(Conexao[SubT]),
@@ -30,12 +33,14 @@ table _Medidas
 			vDRE
 			```
 		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: Valor Geral
 		lineageTag: 32221fd8-43f2-41cf-aaee-048776f9e002
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
 	measure '$ Valor Grafic Total' = ```
 			
+			// Valor Geral Modo Grafico -  Buscando a linha de TOTAL da DRE
 			VAR vCALC = 
 			CALCULATE(
 			    [Valor Geral],
@@ -43,32 +48,42 @@ table _Medidas
 			RETURN
 			vCALC
 			```
+		displayFolder: Graficos
 		lineageTag: ff82c1be-81d6-447a-b955-8d17eb5cebd5
 
 		formatStringDefinition = fxRotuloGrfc( SELECTEDMEASURE() )
 
 	measure '$ Valor Grafic Proventos' =
 			
+			// Valor de Proventos Modo Grafico - Buscando a Linha Proventos da DRE
 			CALCULATE(
 			    [Valor Geral],
 			    Conexao[codlv1] = 1001 )
+		displayFolder: Graficos
 		lineageTag: 72222e57-265a-4b76-9eaf-1da1d17761ac
 
 		formatStringDefinition = fxRotuloGrfc( SELECTEDMEASURE() )
 
 	measure 'SubTitulo Grafic' =
 			
+			// Subtitulo dos Graficos e Tabelas
+			IF(
+			    HASONEFILTER( USU_VBFilial[Fantasia_Empresa] ) = FALSE(), "Todas Filiais",
 			CONCATENATEX( USU_VBFilial, USU_VBFilial[Sigla_FIlial], " | " )
+			)
+		displayFolder: *Outros
 		lineageTag: c9838819-7519-4908-8711-5640bfd096a9
 
 	measure '$ Valor Grafic Recisoes' =
 			
+			// Valor de Recisoes Modo Grafico - Buscando a Linha RECISOES da DRE
 			VAR vCALC =
 			CALCULATE(
 			    [Valor Geral],
 			    Conexao[codlv1] = 1006 )
 			RETURN
 			vCALC
+		displayFolder: Graficos
 		lineageTag: acb1edaf-7b88-45f5-a0a6-c4f1b023cae2
 
 		formatStringDefinition =
@@ -76,20 +91,174 @@ table _Medidas
 				RETURN
 				fxRotuloGrfc( vSELECT )
 
-	measure Medida =
+	measure 'Total Funcionarios' =
 			
+			// Quantidade de Funcionarios Ativos
 			CALCULATE(
-			    [Valor Geral],
-			    Conexao[codlv1] = 1001 )
+			    COUNTROWS( USU_Vbrhcolab ),
+			    USU_Vbrhcolab[sitafa] <> 7
+			)
 		lineageTag: eb5f4868-abf1-4e6e-b30f-8e52e1a3b053
 
-		formatStringDefinition = fxRotuloGrfc( [$ Valor Grafic Proventos] )
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Col Blank' =
 			
+			// Coluna em Branco
 			BLANK()
 		formatString: 0
+		displayFolder: *Outros
 		lineageTag: 2a4182ea-fef8-4256-8d35-b5f05e508905
+
+	measure Contratados =
+			
+			// Mostra o Total de Funcionarios Contratados no Mes Selecionado
+			CALCULATE(
+			    COUNTROWS( USU_Vbrhcolab ),
+			    USERELATIONSHIP( 'CALENDARIO DAX'[Date], USU_Vbrhcolab[datadm] )
+			)
+		formatString: 0
+		lineageTag: e60bad7f-3e3a-41ae-8a60-7d62260d9fa2
+
+	measure Demitidos =
+			
+			// Mostra o Total de Funcionarios Demitidos no Mes Selecionado
+			CALCULATE(
+			    COUNTROWS( USU_Vbrhcolab ),
+			    USU_Vbrhcolab[sitafa] = 7,
+			    USERELATIONSHIP( 'CALENDARIO DAX'[Date], USU_Vbrhcolab[datafa] )
+			)
+		formatString: 0
+		lineageTag: 1d55b052-f7c6-417f-a1c6-cc1e7277e85a
+
+	measure Movimento =
+			
+			// Movimentação de pessoas no mes
+			[Contratados] - [Demitidos]
+		formatString: 0
+		lineageTag: f9d1f7d4-be96-4981-8e3e-81ea61d6f1ec
+
+	measure Headcount = ```
+			
+			// Situação Atual de pessoas na empresa por mes
+			var vDatual = MAX('CALENDARIO DAX'[Date])
+			var vRESULT = 
+			CALCULATE(
+			    [movimento],
+			    FILTER(
+			        ALL('CALENDARIO DAX'),
+			        'CALENDARIO DAX'[Date] <= vDatual)
+			)
+			return
+			IF(
+			IF(
+			    vDatual > EOMONTH( TODAY(),0),BLANK(),
+			vRESULT) = 0,BLANK(),
+			IF(
+			    vDatual > EOMONTH( TODAY(),0),BLANK(),
+			vRESULT)
+			)
+			```
+		formatString: 0
+		lineageTag: 1e9bcf54-20d2-4499-85d5-9b727deb9d09
+
+	measure 'Salario Médio' =
+			
+			// Criado salario médio quantidade de funcionarios ativos no mes dividindo pelo valor pago no mês
+			AVERAGEX(
+			    VALUES( 'CALENDARIO DAX'[Ano-Mes] ),
+			        VAR _Salario = [$ Valor Grafic Total]
+			        VAR _Func = [Headcount]
+			        RETURN
+			        DIVIDE( _Salario, _Func, 0 )
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 890f40cb-e958-4c41-8cb0-7e853384e179
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Total Geral Mes Aterior' =
+			
+			// Mostra o total Geral no mes anterior do selecionado
+			CALCULATE(
+			    [Valor Geral],
+			    DATEADD( 'CALENDARIO DAX'[Date], -1, MONTH )
+			)
+		displayFolder: Valor Geral
+		lineageTag: e29aed55-2a2a-4d2a-a3f9-801bf93bc938
+
+		formatStringDefinition = ```
+				VAR faturamento_bruto = SELECTEDMEASURE()
+				VAR FATvsAA = DIVIDE( [Valor Geral] - [Total Geral Mes Aterior], [Total Geral Mes Aterior], 0 )
+				VAR Faturamento_Ano_Anterior = [Total Geral Mes Aterior]
+				VAR _Percent = 
+				SWITCH(
+				    TRUE(),
+				    FATvsAA > 0 , "⮝",
+				    "⮟" )
+				
+				VAR _Formato = 
+				SWITCH(
+				    TRUE(),
+				    faturamento_bruto >= 1000000, "R$ #,#0,,.00M;R$ -#,#0,,.00M",
+				    faturamento_bruto >= 1000, "R$ #,#0,.00K;R$ -#,#0,.00K",
+				    "R$ #,#0.00;R$ -#,#0.00" )
+				RETURN
+				"""" & FORMAT(Faturamento_Ano_Anterior,_Formato) & UNICHAR(10) & _Percent & FORMAT( FATvsAA,"Percent" ) &  """"
+				```
+
+	measure 'Titulo Grafico' =
+			
+			// Titulo dinamico do grafico
+			
+			IF(
+			    HASONEFILTER( USU_VBFilial[Fantasia_Empresa] ) = FALSE(), "Todas Empresas", SELECTEDVALUE( USU_VBFilial[Fantasia_Empresa] )
+			)
+		displayFolder: *Outros
+		lineageTag: 51be365a-bbe4-43e8-9a58-567fa8c02859
+
+	measure TURNOVER = ```
+			
+			var vADMI = [CONTRATADOS]
+			var vDEMI = [Demitidos]
+			var vsoma = vADMI + vDEMI
+			var vRESUL = DIVIDE(vsoma,2,0)
+			var vTOT = [Headcount] 
+			RETURN
+			DIVIDE(vRESUL,vTOT,0)
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Graficos
+		lineageTag: 827d5782-893e-462b-b8e8-24775b3d4f3e
+
+	measure Medida =
+			
+			AVERAGEX(
+			    VALUES( 'CALENDARIO DAX'[Ano-Mes] ),
+			    [Salario Médio] )
+		lineageTag: 1986deae-b899-4969-9cff-bc7e289586b2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Turnover Mes Aterior' =
+			
+			CALCULATE(
+			    [TURNOVER],
+			    DATEADD( 'CALENDARIO DAX'[Date] , -1, MONTH )
+			)
+		displayFolder: Graficos
+		lineageTag: 65daf8bb-e5d9-4a18-a04c-3f3b8b806461
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Media Ano Turnover' =
+			
+			AVERAGEX(
+			    VALUES( 'CALENDARIO DAX'[Ano-Mes] ),
+			    [TURNOVER] )
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Graficos
+		lineageTag: 4e4b705a-8293-48ff-b466-1fe0db082d75
 
 	partition _Medidas = m
 		mode: import

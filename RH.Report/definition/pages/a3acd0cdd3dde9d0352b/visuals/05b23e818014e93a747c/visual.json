@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "05b23e818014e93a747c",
+  "position": {
+    "x": 291.98992443324937,
+    "y": 0,
+    "z": 2,
+    "height": 143.27455919395464,
+    "width": 430.73047858942061
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Total Funcionarios"
+                }
+              },
+              "queryRef": "_Medidas.Total Funcionarios",
+              "nativeQueryRef": "Total Funcionarios"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "Fantasia_Empresa"
+                }
+              },
+              "queryRef": "USU_VBFilial.Fantasia_Empresa",
+              "nativeQueryRef": "Fantasia_Empresa"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Salario Médio"
+                }
+              },
+              "queryRef": "_Medidas.Salario Médio",
+              "nativeQueryRef": "Salario Médio"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Medida"
+                }
+              },
+              "queryRef": "_Medidas.Medida",
+              "nativeQueryRef": "Medida"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "20a842396a9733056e80",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Total Funcionarios"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "af2e9c4f125d1272dcd6",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "USU_VBFilial"
+              }
+            },
+            "Property": "Fantasia_Empresa"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "a4def9d0d8d2d4953b31",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Salario Médio"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "839142ce7e899e79311a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Medida"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -97,6 +97,14 @@ table 'CALENDARIO DAX'
 
 		annotation SummarizationSetBy = Automatic
 
+	column MesAtual
+		lineageTag: 0db82cff-8771-49ed-b2be-40b7fb1b7b17
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MesAtual]
+
+		annotation SummarizationSetBy = Automatic
+
 	partition 'CALENDARIO DAX' = calculated
 		mode: import
 		source =
@@ -126,7 +134,8 @@ table 'CALENDARIO DAX'
 				            6,"Sexta",
 				            7,"Sabado"),
 				        "Ano-Mes",FORMAT([Date],"mmm","PT-BR")&"-"&RIGHT(YEAR([Date]),2),
-				        "AnoMesOrdem", YEAR( [Date] )*100 + MONTH([Date])
+				        "AnoMesOrdem", YEAR( [Date] )*100 + MONTH([Date]),
+				        "MesAtual", IF( YEAR( [Date] ) = YEAR( TODAY() ) && MONTH( [Date] ) = MONTH( TODAY() ), "S", "N" )
 				        )
 
 	annotation PBI_Id = af5c61feae9e4637b116e0259856b21b

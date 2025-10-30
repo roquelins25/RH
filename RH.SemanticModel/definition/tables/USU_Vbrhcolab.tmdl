@@ -1,0 +1,129 @@
+table USU_Vbrhcolab
+	lineageTag: 07935b41-60ab-4d90-a306-ed5f37d87679
+
+	column numemp
+		dataType: int64
+		formatString: 0
+		lineageTag: e914610f-ccbd-43b4-af8c-cec896ed023b
+		summarizeBy: sum
+		sourceColumn: numemp
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipcol
+		dataType: int64
+		formatString: 0
+		lineageTag: 09e0274b-eadc-4381-9896-d238b777075c
+		summarizeBy: sum
+		sourceColumn: tipcol
+
+		annotation SummarizationSetBy = Automatic
+
+	column numcad
+		dataType: int64
+		formatString: 0
+		lineageTag: bfce7aff-71c0-4bec-b964-924147e90717
+		summarizeBy: sum
+		sourceColumn: numcad
+
+		annotation SummarizationSetBy = Automatic
+
+	column nomfun
+		dataType: string
+		lineageTag: 991ad190-76bf-4903-a47b-0864542ae96d
+		summarizeBy: none
+		sourceColumn: nomfun
+
+		annotation SummarizationSetBy = Automatic
+
+	column codfil
+		dataType: int64
+		formatString: 0
+		lineageTag: a9cbee69-68b7-465d-b894-a74dfb6b4022
+		summarizeBy: sum
+		sourceColumn: codfil
+
+		annotation SummarizationSetBy = Automatic
+
+	column datadm
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 725ba184-cb68-4ed8-bb21-cb69d5e360bc
+		summarizeBy: none
+		sourceColumn: datadm
+
+		annotation SummarizationSetBy = Automatic
+
+	column datafa
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 81768b00-9649-425b-b5e3-78676b330fea
+		summarizeBy: none
+		sourceColumn: datafa
+
+		annotation SummarizationSetBy = Automatic
+
+	column sitafa
+		dataType: int64
+		formatString: 0
+		lineageTag: dbd8f4d5-3eef-4f24-8756-ad781879ee3f
+		summarizeBy: sum
+		sourceColumn: sitafa
+
+		annotation SummarizationSetBy = Automatic
+
+	column dessit
+		dataType: string
+		lineageTag: 1a0754f1-a7df-43ac-922f-9af9d32ea38c
+		summarizeBy: none
+		sourceColumn: dessit
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipsex
+		dataType: string
+		lineageTag: e10fb74a-6343-4a21-bf29-b119e0d66157
+		summarizeBy: none
+		sourceColumn: tipsex
+
+		annotation SummarizationSetBy = Automatic
+
+	column codcar
+		dataType: string
+		lineageTag: 07f9452e-1cd8-4c9e-ae72-ff7ef9ba4aca
+		summarizeBy: none
+		sourceColumn: codcar
+
+		annotation SummarizationSetBy = Automatic
+
+	column titcar
+		dataType: string
+		lineageTag: 267d9e02-daea-4d60-8cd5-9b522f2db098
+		summarizeBy: none
+		sourceColumn: titcar
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_EmpFil
+		dataType: string
+		lineageTag: cf6d9483-edca-44b7-959d-c2d0f1a3b607
+		summarizeBy: none
+		sourceColumn: ID_EmpFil
+
+		annotation SummarizationSetBy = Automatic
+
+	partition USU_Vbrhcolab = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = Sql.Database("192.168.5.13", "sapiens"),
+				    dbo_USU_Vbrhcolab = Fonte{[Schema="dbo",Item="USU_Vbrhcolab"]}[Data],
+				    #"Coluna Mesclada Inserida" = Table.AddColumn(dbo_USU_Vbrhcolab, "ID_EmpFil", each Text.Combine({Text.From([numemp], "pt-BR"), Text.From([codfil], "pt-BR")}, "_"), type text)
+				in
+				    #"Coluna Mesclada Inserida"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

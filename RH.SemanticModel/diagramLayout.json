@@ -5,13 +5,13 @@
       "ordinal": 0,
       "scrollPosition": {
         "x": 0,
-        "y": 0
+        "y": 53.554659595078029
       },
       "nodes": [
         {
           "location": {
-            "x": 626.62264228829531,
-            "y": 292.9306501042617
+            "x": 529.3786551288116,
+            "y": 470.50662665636247
           },
           "nodeIndex": "usu_vbRH",
           "nodeLineageTag": "a4c2335e-0e81-45f2-8cc2-f286b8111fe4",
@@ -36,8 +36,8 @@
         },
         {
           "location": {
-            "x": 883.23189169303714,
-            "y": 647.84264787112841
+            "x": 846.58922986482594,
+            "y": 902.93194752136844
           },
           "nodeIndex": "CALENDARIO DAX",
           "nodeLineageTag": "896abf7f-c1e1-4d4c-8bbd-ef1947da747d",
@@ -62,8 +62,8 @@
         },
         {
           "location": {
-            "x": 872.71741074861939,
-            "y": 125.2506836012605
+            "x": 934.72806922713085,
+            "y": 123.84135045402164
           },
           "nodeIndex": "usu_vbcnvfil",
           "nodeLineageTag": "57c7a77b-82fe-464a-8ad1-d3fd54f4a393",
@@ -75,7 +75,7 @@
         },
         {
           "location": {
-            "x": 1128.5307478038417,
+            "x": 1203.2254046075032,
             "y": 0
           },
           "nodeIndex": "USU_VBFilial",
@@ -86,6 +86,19 @@
           },
           "zIndex": 0,
           "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 1167.306780184274,
+            "y": 499.41462749378752
+          },
+          "nodeIndex": "USU_Vbrhcolab",
+          "nodeLineageTag": "07935b41-60ab-4d90-a306-ed5f37d87679",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "Todas as tabelas",
