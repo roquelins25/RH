@@ -1,0 +1,7 @@
+EVALUATE
+FILTER(
+SUMMARIZE(
+	usu_vbRH,
+	usu_vbRH[Cod. Conta Nv.5],
+	usu_vbRH[Descr. Conta Nv.5] ),
+CONTAINS( usu_vbRH, usu_vbRH[Descr. Conta Nv.5] , "Cursos e Treinamentos" ) )

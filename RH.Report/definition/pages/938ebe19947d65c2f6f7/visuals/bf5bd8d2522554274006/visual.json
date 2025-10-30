@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
-  "name": "5e432652199bcafbb90c",
+  "name": "bf5bd8d2522554274006",
   "position": {
     "x": 313.31670822942641,
-    "y": 217.2568578553616,
+    "y": 216.35910224438902,
     "z": 0,
-    "height": 483.89027431421442,
-    "width": 941.74563591022445
+    "height": 484.788029925187,
+    "width": 940.84788029925187
   },
   "visual": {
     "visualType": "pivotTable",
@@ -395,18 +395,13 @@
             },
             "text": {
               "expr": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "USU_VBFilial"
-                        }
-                      },
-                      "Property": "Fantasia_Empresa"
+                    "SourceRef": {
+                      "Entity": "_Medidas"
                     }
                   },
-                  "Function": 3
+                  "Property": "Titulo Grafico"
                 }
               }
             },

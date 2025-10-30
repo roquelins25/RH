@@ -260,6 +260,25 @@ table _Medidas
 		displayFolder: Graficos
 		lineageTag: 4e4b705a-8293-48ff-b466-1fe0db082d75
 
+	measure 'Mes maior media salarial' = ```
+			
+			// Traz o mes com o valor medio salarial maior no ano selecionado
+			VAR TabelaResumo =
+			    ADDCOLUMNS(
+			        VALUES( 'CALENDARIO DAX'[Ano-Mes] ),
+			        "FaturamentoMensal", [Salario Médio] )
+			
+			VAR MaiorValor = MAXX(TabelaResumo, [FaturamentoMensal])
+			RETURN
+			CALCULATE(
+			    SELECTEDVALUE('CALENDARIO DAX'[Ano-Mes]),
+			    FILTER(TabelaResumo, [FaturamentoMensal] = MaiorValor)
+			)
+			
+			```
+		displayFolder: *Outros
+		lineageTag: 6246c309-4012-4840-9c5e-02b5c7143291
+
 	partition _Medidas = m
 		mode: import
 		source =
