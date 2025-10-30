@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
   "name": "0915049c0842b794f533",
   "position": {
-    "x": 313.31670822942641,
-    "y": 456.05985037406481,
-    "z": 6,
-    "height": 243.29177057356608,
+    "x": 0,
+    "y": 240.27611768583529,
+    "z": 1000,
+    "height": 242.3940149625935,
     "width": 699.35162094763086
   },
   "visual": {
@@ -45,7 +45,8 @@
                 }
               },
               "queryRef": "_Medidas.Headcount",
-              "nativeQueryRef": "Headcount"
+              "nativeQueryRef": "Headcount",
+              "displayName": "Headcount"
             },
             {
               "field": {
@@ -91,7 +92,24 @@
                 }
               },
               "queryRef": "_Medidas.TURNOVER",
-              "nativeQueryRef": "TURNOVER"
+              "nativeQueryRef": "Turnover",
+              "displayName": "Turnover"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "xParametro"
+                    }
+                  },
+                  "Property": "xParametro"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -154,7 +172,7 @@
             "lineChartType": {
               "expr": {
                 "Literal": {
-                  "Value": "'step'"
+                  "Value": "'linear'"
                 }
               }
             },
@@ -189,7 +207,7 @@
             "markerSize": {
               "expr": {
                 "Literal": {
-                  "Value": "5D"
+                  "Value": "3D"
                 }
               }
             },
@@ -197,8 +215,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#0B544B'"
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0.4
                     }
                   }
                 }
@@ -225,6 +244,43 @@
           "selector": {
             "metadata": "_Medidas.TURNOVER"
           }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Headcount"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#f5c4af'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Medidas.Salario Médio"
+          }
         }
       ],
       "labels": [
@@ -240,7 +296,7 @@
             "labelPosition": {
               "expr": {
                 "Literal": {
-                  "Value": "'Above'"
+                  "Value": "'Auto'"
                 }
               }
             },
@@ -382,8 +438,18 @@
           "properties": {
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'% Turnover Demissional ao Longo do Tempo'"
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "xParametro"
+                        }
+                      },
+                      "Property": "xParametro"
+                    }
+                  },
+                  "Function": 3
                 }
               }
             },
@@ -397,7 +463,21 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "12D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -416,8 +496,29 @@
             }
           }
         }
+      ],
+      "divider": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "7016421abf1c9df085d3"
 }

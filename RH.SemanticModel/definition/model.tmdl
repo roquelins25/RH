@@ -27,6 +27,7 @@ ref table Conexao
 ref table usu_vbcnvfil
 ref table USU_VBFilial
 ref table USU_Vbrhcolab
+ref table xParametro
 
 ref cultureInfo pt-BR
 

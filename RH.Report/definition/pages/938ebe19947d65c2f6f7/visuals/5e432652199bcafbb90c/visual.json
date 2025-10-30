@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
-  "name": "11a2e8e4480d3da26344",
+  "name": "5e432652199bcafbb90c",
   "position": {
-    "x": 291.98992443324937,
-    "y": 156.87657430730476,
-    "z": 8,
-    "height": 372.69521410579341,
-    "width": 988.4130982367758
+    "x": 313.31670822942641,
+    "y": 217.2568578553616,
+    "z": 0,
+    "height": 483.89027431421442,
+    "width": 941.74563591022445
   },
   "visual": {
     "visualType": "pivotTable",
@@ -518,78 +518,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "dafe520c36305d023b51",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CALENDARIO DAX"
-              }
-            },
-            "Property": "Nome do Mês"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "39b8e49cc0d3e42245c6",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Conexao"
-              }
-            },
-            "Property": "lv1"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "0784f5fcf70668db01fb",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Conexao"
-              }
-            },
-            "Property": "Tipo"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d0324cb98d96f9a16bfb",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "usu_vbRH"
-              }
-            },
-            "Property": "Descr. Conta Nv.5"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "e93493be2f7e893e0e11",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Valor Geral"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
-  }
+  "isHidden": true
 }

@@ -1,0 +1,49 @@
+table xParametro
+	lineageTag: 8ab1a735-2a85-4cc9-9b5c-ce05b3ee92a4
+
+	column xParametro
+		lineageTag: 8dc70d90-260c-4019-a5df-d3a37981c36d
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'xParametro Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'xParametro Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'xParametro Campos'
+		isHidden
+		lineageTag: 88a92be2-7430-42c3-a658-7f9492307693
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'xParametro Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'xParametro Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: 3a492984-be44-4f8a-876f-a495148d1d00
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition xParametro = calculated
+		mode: import
+		source =
+				{
+				    ("Turnover", NAMEOF('_Medidas'[TURNOVER]), 0),
+				    ("Headcount", NAMEOF('_Medidas'[Headcount]), 1),
+				    ("Salario Médio", NAMEOF('_Medidas'[Salario Médio]), 2)
+				}
+
+	annotation PBI_Id = a0df32d437cd4714b37ce642c5b0728f
+
