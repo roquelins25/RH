@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "84824233a270a5d00dc4",
   "position": {
-    "x": 191.33501259445842,
-    "y": 326.448362720403,
-    "z": 11,
-    "height": 374.50881612090677,
-    "width": 1089.0680100755667
+    "x": 213.30210772833723,
+    "y": 0,
+    "z": 2000,
+    "height": 390.3512880562061,
+    "width": 1066.5105386416863
   },
   "visual": {
     "visualType": "pivotTable",
@@ -19,14 +19,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "CALENDARIO DAX"
+                      "Entity": "xCalendarioTable"
                     }
                   },
-                  "Property": "Nome do Mês"
+                  "Property": "Periodo"
                 }
               },
-              "queryRef": "CALENDARIO DAX.Nome do Mês",
-              "nativeQueryRef": "Nome do Mês",
+              "queryRef": "xCalendarioTable.Periodo",
+              "nativeQueryRef": "Periodo",
               "active": true
             }
           ]
@@ -69,14 +69,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "usu_vbRH"
+                      "Entity": "Orçado"
                     }
                   },
-                  "Property": "Descr. Conta Nv.5"
+                  "Property": "Desc"
                 }
               },
-              "queryRef": "usu_vbRH.Descr. Conta Nv.5",
-              "nativeQueryRef": "Descr. Conta Nv.5",
+              "queryRef": "Orçado.Desc",
+              "nativeQueryRef": "Desc",
               "active": false
             }
           ]
@@ -91,11 +91,25 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Valor Geral"
+                  "Property": "DRECORRETO"
                 }
               },
-              "queryRef": "_Medidas.Valor Geral",
-              "nativeQueryRef": "Valor Geral"
+              "queryRef": "_Medidas.Medida",
+              "nativeQueryRef": "DRECORRETO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Valor Geral ANO"
+                }
+              },
+              "queryRef": "_Medidas.Valor Geral ANO",
+              "nativeQueryRef": "Valor Geral ANO"
             }
           ]
         }
@@ -164,7 +178,7 @@
           },
           {
             "queryRefs": [
-              "usu_vbRH.Descr. Conta Nv.5"
+              "Orçado.Desc"
             ],
             "isCollapsed": true,
             "isPinned": true
@@ -201,7 +215,18 @@
                   }
                 }
               ],
-              "isToggled": true
+              "isToggled": true,
+              "children": [
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'Salarios'"
+                      }
+                    }
+                  ]
+                }
+              ]
             },
             {
               "identityValues": [
@@ -242,6 +267,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "columnSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -314,7 +346,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "241.11289962773338D"
+                  "Value": "340.4881848651556D"
                 }
               }
             }
@@ -330,7 +362,7 @@
             "showExpandCollapseButtons": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -517,86 +549,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "96927b86a878e97214d3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Conexao"
-              }
-            },
-            "Property": "Tipo"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "392b0cc98744469ae77f",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Conexao"
-              }
-            },
-            "Property": "lv1"
-          }
-        },
-        "type": "Categorical",
-        "objects": {
-          "general": [
-            {
-              "properties": {}
-            }
-          ]
-        }
-      },
-      {
-        "name": "f5e72383059029c1522c",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Valor Geral"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "eb73baacd4361c8469e5",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "usu_vbRH"
-              }
-            },
-            "Property": "Descr. Conta Nv.5"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "ee7877492176219730a1",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CALENDARIO DAX"
-              }
-            },
-            "Property": "Nome do Mês"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

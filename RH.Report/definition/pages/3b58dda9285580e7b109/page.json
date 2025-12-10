@@ -98,5 +98,13 @@
         }
       }
     ]
-  }
+  },
+  "visibility": "HiddenInViewMode",
+  "visualInteractions": [
+    {
+      "source": "06bdf132a77b475f0c1e",
+      "target": "84824233a270a5d00dc4",
+      "type": "DataFilter"
+    }
+  ]
 }

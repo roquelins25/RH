@@ -15,9 +15,17 @@ relationship 40da2065-4a0c-8dad-fc0d-7907edecd682
 	fromColumn: USU_Vbrhcolab.ID_EmpFil
 	toColumn: usu_vbcnvfil.EmpRH
 
-relationship db00571b-ed5c-4397-da96-7377641de688
-	fromColumn: usu_vbRH.data_lancamento
-	toColumn: 'CALENDARIO DAX'.Date
+relationship 4d1e2df8-d44d-ec48-1db1-ef0d38b5903c
+	fromColumn: 'Saldo Aves'.empfil
+	toColumn: usu_vbcnvfil.EmpOri
+
+relationship 7049cbb3-0814-c678-5db5-59d14d8659f2
+	fromColumn: Orçado.empresa
+	toColumn: usu_vbcnvfil.EmpOri
+
+relationship 325357f2-5f36-34c4-f829-170a77cd7da2
+	fromColumn: Orçado.codlv5
+	toColumn: Conexao.'cod.conta'
 
 relationship b59faccf-9127-0886-211a-d13b77eef316
 	isActive: false
@@ -28,4 +36,17 @@ relationship 02de38fc-e6e0-8da3-ca44-36bb871d9520
 	isActive: false
 	fromColumn: USU_Vbrhcolab.datafa
 	toColumn: 'CALENDARIO DAX'.Date
+
+relationship f47d08e7-3c75-3dc7-b556-e0fc4c648be7
+	fromColumn: 'Saldo Aves'.apddata
+	toColumn: 'CALENDARIO DAX'.Date
+
+relationship 965d11fb-221f-ac84-9ab9-436da6284d95
+	fromColumn: usu_vbRH.competencia
+	toColumn: 'CALENDARIO DAX'.Date
+
+relationship 2299700e-5cc6-faf3-8d95-e74fd0d1e424
+	toCardinality: many
+	fromColumn: Orçado.Atributo
+	toColumn: 'CALENDARIO DAX'.AnoMesOrdem
 

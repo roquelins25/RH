@@ -1,14 +1,29 @@
 table _Medidas
 	lineageTag: 1192f89c-c2be-4a7f-b804-a0eb62b591b8
 
-	measure '$ Valor' =
+	measure '$ Valor' = ```
 			
 			// Soma Geral da tabela, Buscando somente Contabilizados e retirado contas impertinentes que nao existe na tabela Conexão
+			VAR vTABLE =       
+			       { "40010010030109",
+			        "40010010030006",
+			        "40010010120008",
+			        "50010060010008",
+			        "40010010120009",
+			        "50010060010022",
+			        "50010010020007",
+			        "50010010020212" }
+			
+			
+			VAR vVALOR = 
 			CALCULATE(
 			    SUM( usu_vbRH[Valor] ),
 			    usu_vbRH[Origem] = "Contabilizado",
 			    NOT( ISBLANK( Conexao[cod.conta] ) )
 			)
+			RETURN 
+			IF( vVALOR < 0 , 0 , vVALOR )
+			```
 		displayFolder: Valor Geral
 		lineageTag: 364863d5-4fd9-4439-a90b-5211802a143c
 
@@ -20,7 +35,7 @@ table _Medidas
 			VAR vDRE = 
 			    SWITCH(
 			        SELECTEDVALUE(Conexao[SubT]),
-			        "A", [$ Valor],
+			        "A", [$ Valor] ,
 			        "ST", CALCULATE(
 			                [$ Valor],
 			                FILTER(
@@ -32,11 +47,10 @@ table _Medidas
 			RETURN
 			vDRE
 			```
-		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
 		displayFolder: Valor Geral
 		lineageTag: 32221fd8-43f2-41cf-aaee-048776f9e002
 
-		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure '$ Valor Grafic Total' = ```
 			
@@ -91,16 +105,51 @@ table _Medidas
 				RETURN
 				fxRotuloGrfc( vSELECT )
 
-	measure 'Total Funcionarios' =
+	measure 'Total Funcionarios' = ```
 			
 			// Quantidade de Funcionarios Ativos
+			VAR vUltimaData =
+			    LASTDATE ( 'CALENDARIO DAX'[Date] )
+			
+			VAR vPrimeiraData =
+			    DATE (
+			        YEAR ( EDATE ( vUltimaData, -2 ) ),
+			        MONTH ( EDATE ( vUltimaData, -2 ) ),
+			        1
+			    )
+			VAR vAFAST_DEPOISFILTRO = 
+			CALCULATE(
+			    CALCULATE(
+			        COUNTROWS( USU_Vbrhcolab ),
+			        FILTER(
+			            ALL( USU_Vbrhcolab ),
+			            USU_Vbrhcolab[datafa] >= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			            USU_Vbrhcolab[datadm] <= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			            USU_Vbrhcolab[sitafa] IN{7,2} &&
+			            NOT USU_Vbrhcolab[codcar] IN{"00014","00043"} &&
+			            USU_Vbrhcolab[tipcol] = 1
+			        )
+			    ),
+			DATESBETWEEN( 'CALENDARIO DAX'[Date], vPrimeiraData, vUltimaData )
+			)
+			VAR vTOTAL =
 			CALCULATE(
 			    COUNTROWS( USU_Vbrhcolab ),
-			    USU_Vbrhcolab[sitafa] <> 7
+			    FILTER(
+			        ALL( USU_Vbrhcolab ),
+			        USU_Vbrhcolab[datafa] <= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			        USU_Vbrhcolab[datadm] <= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			        USU_Vbrhcolab[sitafa] IN{1,2,14,15} &&
+			        NOT USU_Vbrhcolab[codcar] IN{"00014","00043"} &&
+			        USU_Vbrhcolab[tipcol] = 1
+			    )
 			)
+			RETURN
+			vAFAST_DEPOISFILTRO + vTOTAL
+			```
+		formatString: 0
+		displayFolder: Valores
 		lineageTag: eb5f4868-abf1-4e6e-b30f-8e52e1a3b053
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Col Blank' =
 			
@@ -118,6 +167,7 @@ table _Medidas
 			    USERELATIONSHIP( 'CALENDARIO DAX'[Date], USU_Vbrhcolab[datadm] )
 			)
 		formatString: 0
+		displayFolder: Valores
 		lineageTag: e60bad7f-3e3a-41ae-8a60-7d62260d9fa2
 
 	measure Demitidos =
@@ -125,10 +175,11 @@ table _Medidas
 			// Mostra o Total de Funcionarios Demitidos no Mes Selecionado
 			CALCULATE(
 			    COUNTROWS( USU_Vbrhcolab ),
-			    USU_Vbrhcolab[sitafa] = 7,
+			    USU_Vbrhcolab[sitafa] IN{3,4,5,6,7,8,9,10,26,22,30,33,40},
 			    USERELATIONSHIP( 'CALENDARIO DAX'[Date], USU_Vbrhcolab[datafa] )
 			)
 		formatString: 0
+		displayFolder: Valores
 		lineageTag: 1d55b052-f7c6-417f-a1c6-cc1e7277e85a
 
 	measure Movimento =
@@ -136,6 +187,7 @@ table _Medidas
 			// Movimentação de pessoas no mes
 			[Contratados] - [Demitidos]
 		formatString: 0
+		displayFolder: Valores
 		lineageTag: f9d1f7d4-be96-4981-8e3e-81ea61d6f1ec
 
 	measure Headcount = ```
@@ -145,21 +197,30 @@ table _Medidas
 			var vRESULT = 
 			CALCULATE(
 			    [movimento],
+			        USU_Vbrhcolab[codcar] <> "00014",
 			    FILTER(
 			        ALL('CALENDARIO DAX'),
 			        'CALENDARIO DAX'[Date] <= vDatual)
 			)
 			return
-			IF(
-			IF(
-			    vDatual > EOMONTH( TODAY(),0),BLANK(),
-			vRESULT) = 0,BLANK(),
-			IF(
-			    vDatual > EOMONTH( TODAY(),0),BLANK(),
-			vRESULT)
+			IF( HASONEFILTER( 'CALENDARIO DAX'[Ano-Mes] ),
+			
+			    IF(
+			        IF(
+			            vDatual > EOMONTH( TODAY(),0),BLANK(),
+			        vRESULT) = 0,BLANK(),
+			            IF(
+			                vDatual > EOMONTH( TODAY(),0),BLANK(),
+			            vRESULT)
+			    ),
+			CALCULATE(
+			    vRESULT ,
+			    LASTDATE( 'CALENDARIO DAX'[Date] )
+			)
 			)
 			```
 		formatString: 0
+		displayFolder: Valores
 		lineageTag: 1e9bcf54-20d2-4499-85d5-9b727deb9d09
 
 	measure 'Salario Médio' =
@@ -168,11 +229,12 @@ table _Medidas
 			AVERAGEX(
 			    VALUES( 'CALENDARIO DAX'[Ano-Mes] ),
 			        VAR _Salario = [$ Valor Grafic Total]
-			        VAR _Func = [Headcount]
+			        VAR _Func = [Total Funcionarios]
 			        RETURN
 			        DIVIDE( _Salario, _Func, 0 )
 			)
 		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: Valores
 		lineageTag: 890f40cb-e958-4c41-8cb0-7e853384e179
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
@@ -231,14 +293,58 @@ table _Medidas
 		displayFolder: Graficos
 		lineageTag: 827d5782-893e-462b-b8e8-24775b3d4f3e
 
-	measure Medida =
+	measure DRECORRETO = ```
 			
-			AVERAGEX(
-			    VALUES( 'CALENDARIO DAX'[Ano-Mes] ),
-			    [Salario Médio] )
+			VAR vUltimaData =
+			    LASTDATE ( 'CALENDARIO DAX'[Date] )
+			
+			VAR vPrimeiraData =
+			    DATE (
+			        YEAR ( EDATE ( vUltimaData, -2 ) ),
+			        MONTH ( EDATE ( vUltimaData, -2 ) ),
+			        1
+			    )
+			
+			VAR vMeses=
+			    CALCULATE(
+			        [Valor Geral ANO],
+			        DATESBETWEEN( 'CALENDARIO DAX'[Date], vPrimeiraData, vUltimaData ),
+			        TREATAS( VALUES( xCalendarioTable[CALENDARIO DAX_Ano-Mes] ), 'CALENDARIO DAX'[Ano-Mes] )
+			    )
+			VAR vMesesOrcado=
+			    CALCULATE(
+			        [Total Orçado],
+			        vUltimaData
+			    )
+			VAR vDiffMes = 
+			[Valor Geral] - vMesesOrcado
+			------------------------------ ANO --------------------
+			VAR vGeralAno=
+			    CALCULATE(
+			        [Valor Geral ANO],
+			        TREATAS( VALUES(  xCalendarioTable[CALENDARIO DAX_Ano-Mes] ), 'CALENDARIO DAX'[AnoTEXT] ),
+			        ALL( 'CALENDARIO DAX'[Ano-Mes] )
+			    )
+			VAR vOrcadoAno=
+			    CALCULATE(
+			        [Total Orçado],
+			        ALL( 'CALENDARIO DAX'[Ano-Mes] )
+			    )
+			VAR vDffAno = CALCULATE( [Valor Geral], FILTER( ALL('CALENDARIO DAX'), 'CALENDARIO DAX'[Ano] = YEAR( vUltimaData ) ) ) - vOrcadoAno
+			RETURN
+			SWITCH(
+			    SELECTEDVALUE( xCalendarioTable[Cod. Periodo] ),
+			    1, vMeses,
+			    2, vMesesOrcado,
+			    3, vDiffMes,
+			    4, vOrcadoAno,
+			    5, vGeralAno,
+			    6, vDffAno)
+			```
+		formatString: #,0
 		lineageTag: 1986deae-b899-4969-9cff-bc7e289586b2
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		annotation PBI_FormatHint = {"isDecimal":true}
 
 	measure 'Turnover Mes Aterior' =
 			
@@ -278,6 +384,184 @@ table _Medidas
 			```
 		displayFolder: *Outros
 		lineageTag: 6246c309-4012-4840-9c5e-02b5c7143291
+
+	measure 'Headcount Jovem Aprendiz' = ```
+			
+			// Situação Atual de pessoas na empresa por mes
+			VAR vAFAST_DEPOISFILTRO = 
+			    CALCULATE(
+			        COUNTROWS( USU_Vbrhcolab ),
+			        FILTER(
+			            ALL( USU_Vbrhcolab ),
+			            USU_Vbrhcolab[datafa] >= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			            USU_Vbrhcolab[datadm] <= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			            USU_Vbrhcolab[sitafa] IN{7,2} &&
+			            USU_Vbrhcolab[codcar] IN{"00014","00043"} &&
+			            USU_Vbrhcolab[tipcol] = 1
+			        )
+			    )
+			VAR vTOTAL =
+			CALCULATE(
+			    COUNTROWS( USU_Vbrhcolab ),
+			    FILTER(
+			        ALL( USU_Vbrhcolab ),
+			        USU_Vbrhcolab[datafa] <= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			        USU_Vbrhcolab[datadm] <= LASTDATE( 'CALENDARIO DAX'[Date] ) &&
+			        USU_Vbrhcolab[sitafa] IN{1,2,14,15} &&
+			        USU_Vbrhcolab[codcar] IN{"00014","00043"} &&
+			        USU_Vbrhcolab[tipcol] = 1
+			    )
+			)
+			RETURN
+			vAFAST_DEPOISFILTRO + vTOTAL
+			```
+		formatString: 0
+		displayFolder: Valores
+		lineageTag: a835364d-09a0-476e-9941-aab9c2e8d0cc
+
+	measure 'Total Aves' =
+			
+			// verifica via sistema o total de aves do produtivo
+			CALCULATE(
+			    SUM( 'Saldo Aves'[saldoacumulado_femea] ),
+			    LASTDATE( 'CALENDARIO DAX'[Date] )
+			)
+		formatString: #,0
+		displayFolder: Valor Geral
+		lineageTag: 7f8d3727-918c-4c0c-a6be-b4ee5dc67e65
+
+	measure 'Total Aves por Func' =
+			
+			DIVIDE( [Total Aves] , [Total Funcionarios], 0)
+		formatString: #,0
+		displayFolder: Valores
+		lineageTag: 793657b7-faed-42b7-95e6-5aaecb652808
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Total Orçado' = ```
+			
+			VAR vDRE = 
+			    SWITCH(
+			        SELECTEDVALUE(Conexao[SubT]),
+			        "A", SUM( 'Orçado'[Valor] ),
+			        "ST", CALCULATE(
+			                SUM( 'Orçado'[Valor] ),
+			                FILTER(
+			                    ALL(Conexao), 
+			                    Conexao[codlv1] <= MAX(Conexao[codlv1])
+			                )
+			        )
+			    )
+			RETURN
+			vDRE
+			```
+		displayFolder: Valor Geral
+		lineageTag: 8fb2efed-59f3-4d3e-aef3-a0d6d05e7c12
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Ytd =
+			
+			IF(
+			    ISINSCOPE( 'CALENDARIO DAX'[Ano-Mes] ), [Valor Geral] ,
+			TOTALYTD(
+			    [Valor Geral],
+			    'CALENDARIO DAX'[Date] )
+			)
+		displayFolder: Valor Geral
+		lineageTag: 22ec80a7-3d53-44b6-a104-a32389bdb8b4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Diff Orçado vs Real' = ```
+			
+			 [Valor Geral] - [Total Orçado]
+			```
+		formatString: #,0
+		displayFolder: Valor Geral
+		lineageTag: fb8a28e6-621b-4672-8391-f5644ee796d8
+
+	measure 'Valor Geral ANO' = ```
+			
+			VAR vRESULT = 
+			SWITCH(
+			    TRUE(),
+			    SELECTEDVALUE( Conexao[codlv1] ) = 1009 , [Total Aves por Func] , 
+			    SELECTEDVALUE( Conexao[codlv1] ) = 1010 , [Total Aves] , 
+			    SELECTEDVALUE( Conexao[codlv1] ) = 1011 , [Total Funcionarios] , 
+			    SELECTEDVALUE( Conexao[codlv1] ) = 1012 , [Salario Médio]  ,
+			    [Valor Geral] )
+			RETURN
+			vRESULT
+			```
+		displayFolder: Valor Geral\ANO
+		lineageTag: cde59b52-66a9-4cdf-beda-e2959e887439
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Orçado ANO' = ```
+			
+			IF(
+			    ISINSCOPE( 'CALENDARIO DAX'[Nome do Mês] ) = FALSE(), 
+			    CALCULATE(
+			        [Total Orçado],
+			        ALL( 'CALENDARIO DAX'[Ano-Mes] ),
+			        VALUES( 'CALENDARIO DAX'[Ano] )
+			    ),
+			[Total Orçado] )
+			```
+		formatString: #,0
+		displayFolder: Valor Geral\ANO
+		lineageTag: 9d01861c-4ef4-4caf-b3b1-b18263f21cb1
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Diff ANO' =
+			
+			[Total Orçado ANO] - [Valor Geral ANO]
+		formatString: #,0
+		displayFolder: Valor Geral\ANO
+		lineageTag: f5e706aa-c577-4447-a7fe-5d348d7291e9
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Medida =
+			
+			VAR vUltimaData =
+			    LASTDATE ( 'CALENDARIO DAX'[Date] )
+			
+			VAR vPrimeiraData =
+			    DATE (
+			        YEAR ( EDATE ( vUltimaData, -3 ) ),
+			        MONTH ( EDATE ( vUltimaData, -3 ) ),
+			        1
+			    )
+			
+			RETURN
+			    vPrimeiraData
+		formatString: General Date
+		lineageTag: 329d9652-0a46-49af-9638-85be1be7d3df
+
+	measure 'Filtro Grafic' =
+			
+			// Subtitulo dos Graficos e Tabelas
+			IF(
+			    HASONEFILTER( USU_VBFilial[Fantasia_Empresa] ) = FALSE(), "Todas Filiais",
+			CONCATENATEX( USU_VBFilial, USU_VBFilial[ID_Emp_Fil], " | " )
+			)
+		displayFolder: *Outros
+		lineageTag: 38b045ec-0eec-47ad-a4e3-dc018a9c7091
+
+	measure Ap =
+			
+			CALCULATE(
+			    COUNTROWS( USU_Vbrhcolab ),
+			    USU_Vbrhcolab[codcar] IN{ "00014", "00043"}
+			    )
+		formatString: 0
+		displayFolder: Valores
+		lineageTag: 46769c71-9758-419a-a6d3-d2eabd6a71de
 
 	partition _Medidas = m
 		mode: import

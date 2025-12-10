@@ -27,7 +27,7 @@ table Conexao
 		dataType: int64
 		formatString: 0
 		lineageTag: e771c554-28ce-4cd5-b2e2-5bd9827ceed2
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: codlv1
 
 		annotation SummarizationSetBy = Automatic
@@ -36,7 +36,7 @@ table Conexao
 		dataType: int64
 		formatString: 0
 		lineageTag: e21a26b9-9f04-4851-abc2-4fa3c214d57d
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: CodTipo
 
 		annotation SummarizationSetBy = Automatic

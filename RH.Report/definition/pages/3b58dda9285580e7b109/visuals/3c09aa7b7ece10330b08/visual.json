@@ -1,0 +1,167 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "3c09aa7b7ece10330b08",
+  "position": {
+    "x": 212.45901639344262,
+    "y": 390.3512880562061,
+    "z": 3000,
+    "height": 330.49180327868851,
+    "width": 636.53395784543329
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "Fantasia_Empresa"
+                }
+              },
+              "queryRef": "USU_VBFilial.Fantasia_Empresa",
+              "nativeQueryRef": "Fantasia_Empresa",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "ID_Emp_Fil"
+                }
+              },
+              "queryRef": "USU_VBFilial.ID_Emp_Fil",
+              "nativeQueryRef": "ID_Emp_Fil",
+              "active": false
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Total Funcionarios"
+                }
+              },
+              "queryRef": "_Medidas.Total Funcionarios",
+              "nativeQueryRef": "Total Funcionarios"
+            }
+          ]
+        }
+      }
+    },
+    "expansionStates": [
+      {
+        "roles": [
+          "Rows"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "USU_VBFilial.Fantasia_Empresa"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "Fantasia_Empresa"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "USU_VBFilial.ID_Emp_Fil"
+            ],
+            "isPinned": true
+          }
+        ],
+        "root": {}
+      }
+    ],
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "39e7bf20aa906524d555",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "USU_VBFilial"
+              }
+            },
+            "Property": "Fantasia_Empresa"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "106c98b334099dcc3086",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "USU_VBFilial"
+              }
+            },
+            "Property": "ID_Emp_Fil"
+          }
+        },
+        "type": "Categorical",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "376dacb16336e16ab489",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Total Funcionarios"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+table Orçado
+	lineageTag: 6dd72dda-7abe-4c53-a29c-108ca79d2195
+
+	column empresa
+		dataType: string
+		lineageTag: ef1d16f0-d3cd-438e-9913-fc5e38a6bc04
+		summarizeBy: none
+		sourceColumn: empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column codlv5
+		dataType: string
+		lineageTag: 8d600a39-eea5-4a38-a748-742046790448
+		summarizeBy: none
+		sourceColumn: codlv5
+
+		annotation SummarizationSetBy = Automatic
+
+	column Desc
+		dataType: string
+		lineageTag: c0220095-c34c-44cc-87cd-234e2055d12c
+		summarizeBy: none
+		sourceColumn: Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column Atributo
+		dataType: string
+		lineageTag: 6990783c-adbe-4740-85e9-1f66aeff4081
+		summarizeBy: none
+		sourceColumn: Atributo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Valor
+		dataType: double
+		lineageTag: acbe7965-3dd0-4258-8970-bb9f08828202
+		summarizeBy: sum
+		sourceColumn: Valor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Orçado = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("\\192.168.5.17\setores\TI\BI\Excel\RH.xlsx"), null, true),
+				    Planilha3_Sheet = Fonte{[Item="Planilha3",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Planilha3_Sheet, [PromoteAllScalars=true]),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Cabeçalhos Promovidos", each ([empresa] <> null)),
+				    #"Colunas Não Dinâmicas" = Table.UnpivotOtherColumns(#"Linhas Filtradas", {"empresa", "codlv5", "Desc"}, "Atributo", "Valor"),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Colunas Não Dinâmicas",{{"Valor", type number}, {"Desc", type text}, {"codlv5", type text}, {"empresa", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

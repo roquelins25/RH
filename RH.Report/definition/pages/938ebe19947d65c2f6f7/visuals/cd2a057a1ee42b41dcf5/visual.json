@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "cd2a057a1ee42b41dcf5",
   "position": {
     "x": 91.571072319201988,
     "y": 69.127182044887775,
     "z": 2000,
     "height": 61.047381546134659,
-    "width": 211.87032418952617
+    "width": 211.87032418952617,
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -226,20 +227,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "369425cbae9f0bea2adc",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Valor Geral"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

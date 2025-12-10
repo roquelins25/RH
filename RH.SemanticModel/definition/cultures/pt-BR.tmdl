@@ -2411,7 +2411,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "entity__medida.medida": {
+			    "entity__medida.total_funcionarios": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "_Medidas",
@@ -2421,8 +2421,28 @@ cultureInfo pt-BR
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "medida": {
+			          "total funcionarios": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate funcionario": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall funcionario": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
 			          }
 			        }
 			      ]
@@ -2484,20 +2504,17 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "entity__medida.entity__medida_FormatString": {
+			    "entity__medida.contratados": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "_Medidas",
-			          "ConceptualProperty": "_Medida FormatString"
+			          "ConceptualProperty": "Contratados"
 			        }
 			      },
 			      "State": "Generated",
-			      "Visibility": {
-			        "Value": "Hidden"
-			      },
 			      "Terms": [
 			        {
-			          "_medida FormatString": {
+			          "contratados": {
 			            "State": "Generated"
 			          }
 			        }
@@ -2564,9 +2581,2104 @@ cultureInfo pt-BR
 			          }
 			        }
 			      ]
+			    },
+			    "entity__medida.headcount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Headcount"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "headcount": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.turnover": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "TURNOVER"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "turnover": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "business": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "throughput": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "trade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.demitidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Demitidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "demitidos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.movimento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Movimento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "movimento": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.salario_médio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Salario Médio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "salario médio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_geral_mes_aterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total Geral Mes Aterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total geral mes aterior": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate geral me aterior": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "overall geral me aterior": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.titulo_grafico": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Titulo Grafico"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo grafico": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.drecorreto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "DRECORRETO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "drecorreto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.turnover_mes_aterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Turnover Mes Aterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "turnover mes aterior": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.media_ano_turnover": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Media Ano Turnover"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "media ano turnover": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "media ano income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "media ano revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "media ano business": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "media ano throughput": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "media ano trade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.mes_maior_media_salarial": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Mes maior media salarial"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes maior media salarial": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.headcount_jovem_aprendiz": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Headcount Jovem Aprendiz"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "headcount jovem aprendiz": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Aprendiz/Estagiario": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.entity__total_geral_mes_aterior_FormatString": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "_Total Geral Mes Aterior FormatString"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "_total geral mes aterior FormatString": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario_dax.mes_atual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO DAX",
+			          "ConceptualProperty": "MesAtual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes atual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me atual": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "MesAtual": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "USU vbrhcolab": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "USU_Vbrhcolab": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.numemp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "numemp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "numemp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.tipcol": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "tipcol"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipcol": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.numcad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "numcad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "numcad": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.nomfun": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "nomfun"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nomfun": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.codfil": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "codfil"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "codfil": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.datadm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "datadm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datadm": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "USU_vbrhcolab.datafa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "datafa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datafa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "USU_vbrhcolab.sitafa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "sitafa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sitafa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.dessit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "dessit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dessit": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.tipsex": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "tipsex"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipsex": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.codcar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "codcar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "codcar": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.titcar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "titcar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titcar": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab.ID_emp_fil": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USU_Vbrhcolab",
+			          "ConceptualProperty": "ID_EmpFil"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ID emp fil": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_EmpFil": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification emp fil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identity emp fil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identifier emp fil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "credential emp fil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "x_parametro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xParametro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "x parametro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "xParametro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "x_parametro.x_parametro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xParametro",
+			          "ConceptualProperty": "xParametro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "x parametro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "x parametro name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "xParametro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "x_parametro.xParametro_campos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xParametro",
+			          "ConceptualProperty": "xParametro Campos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "xParametro campos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "x_parametro.xParametro_pedido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xParametro",
+			          "ConceptualProperty": "xParametro Pedido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "xParametro pedido": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_aves": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total Aves"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total aves": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aves": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate ave": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall ave": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_aves_por_func": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total Aves por Func"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total aves por func": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate ave por func": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "overall ave por func": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "saldo ave": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.empcodigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "empcodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "empcodigo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.empfil": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "empfil"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "empfil": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.filcodigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "filcodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "filcodigo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.lotnumero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "lotnumero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lotnumero": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.lindescricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "lindescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lindescricao": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.apddata": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "apddata"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "apddata": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "entity__medida.total_orçado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total Orçado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total orçado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate orçado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall orçado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ytd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ytd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ytd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "year to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.573
+			          }
+			        }
+			      ]
+			    },
+			    "orçado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Orçado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "orçado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "orçado.empresa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Orçado",
+			          "ConceptualProperty": "empresa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "empresa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "orçado.codlv_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Orçado",
+			          "ConceptualProperty": "codlv5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "codlv 5": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "codlv5": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "orçado.desc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Orçado",
+			          "ConceptualProperty": "Desc"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "desc": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "orçado.atributo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Orçado",
+			          "ConceptualProperty": "Atributo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "atributo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "orçado.valor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Orçado",
+			          "ConceptualProperty": "Valor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "courage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bravery": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "heroism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "fearlessness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "boldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "gallantry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "lionheartedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pluck": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "spirit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nerve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.diff_orçado_vs_real": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Diff Orçado vs Real"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "diff orçado vs real": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.valor_geral_ANO": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Valor Geral ANO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor geral ANO": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_orçado_ANO": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total Orçado ANO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total orçado ANO": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate orçado ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall orçado ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.diff_ANO": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Diff ANO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "diff ANO": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "x_calendario_table": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xCalendarioTable"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "x calendario table": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "xCalendarioTable": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "x calendario tabletop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "x calendario bench": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario board": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario counter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario stand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario slab": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario desk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario stall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario table top": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "x calendario spreadsheet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "usu_vb_RH.valor_correct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "usu_vbRH",
+			          "ConceptualProperty": "ValorCorrect"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor correct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ValorCorrect": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "courage correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "bravery correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "heroism correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "fearlessness correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "boldness correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "gallantry correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "lionheartedness correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "pluck correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "spirit correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "nerve correct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Medida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "entity__medida.filtro_grafic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Filtro Grafic"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "filtro grafic": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ap": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ap"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ap": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "calendario_dax.ano_TEXT": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CALENDARIO DAX",
+			          "ConceptualProperty": "AnoTEXT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano TEXT": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AnoTEXT": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ano manuscript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ano transcript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ano typescript": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ano edition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ano version": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ano writing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ano script": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ano copy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ano schoolbook": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "ano reader": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.lotcodalt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "lotcodalt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lotcodalt": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.lottipo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "lottipo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lottipo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.semana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "semana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.saldoacumulado_femea": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "saldoacumulado_femea"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "saldoacumulado femea": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "saldoacumulado_femea": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "saldo_ave.capacidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Saldo Aves",
+			          "ConceptualProperty": "capacidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "capacidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "x_calendario_table.CALENDARIO_DAX_AnoMe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xCalendarioTable",
+			          "ConceptualProperty": "CALENDARIO DAX_Ano-Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CALENDARIO DAX_Ano-Me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "x_calendario_table.CALENDARIO_DAX_Mês_abrev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xCalendarioTable",
+			          "ConceptualProperty": "CALENDARIO DAX_Mês Abrev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CALENDARIO DAX_Mês abrev": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CALENDARIO DAX_Mê abrev": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "x_calendario_table.CALENDARIO_DAX_Mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xCalendarioTable",
+			          "ConceptualProperty": "CALENDARIO DAX_Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CALENDARIO DAX_Mê": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "x_calendario_table.periodo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xCalendarioTable",
+			          "ConceptualProperty": "Periodo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "periodo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "x_calendario_table.cod__periodo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "xCalendarioTable",
+			          "ConceptualProperty": "Cod. Periodo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cod. periodo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "saldo_ave_has_calendario_dax": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "calendario_dax"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_calendario_dax"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_saldo_aves"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_usu_vbcnvfil": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "usu_vbcnvfil": {
+			          "Target": {
+			            "Entity": "usu_vbcnvfil"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "usu_vbcnvfil"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_usu_vbcnvfils"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vbcnvfil"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vbcnvfils_have_saldo_aves"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_usu_vbcnvfil": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "usu_vbcnvfil": {
+			          "Target": {
+			            "Entity": "usu_vbcnvfil"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "usu_vbcnvfil"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_usu_vbcnvfils"
+			        }
+			      ]
+			    },
+			    "usu_vbcnvfil_has_USU_VB_filial": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbcnvfil"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vbcnvfil": {
+			          "Target": {
+			            "Entity": "usu_vbcnvfil"
+			          }
+			        },
+			        "USU_VB_filial": {
+			          "Target": {
+			            "Entity": "USU_VB_filial"
+			          },
+			          "Nouns": [
+			            {
+			              "emp nov": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vbcnvfil"
+			            },
+			            "Object": {
+			              "Role": "USU_VB_filial"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vbcnvfils_have_USU_VB_filial"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_VB_filial"
+			            },
+			            "Object": {
+			              "Role": "usu_vbcnvfil"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_VB_filial_have_usu_vbcnvfils"
+			        }
+			      ]
+			    },
 			    "usu_vb_RH_has_calendario_dax": {
 			      "Binding": {
 			        "ConceptualEntity": "usu_vbRH"
@@ -2613,6 +4725,2989 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "usu_vb_RH_has_conexao": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          },
+			          "Nouns": [
+			            {
+			              "cod. conta nv.5": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "conexao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_conexaos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "usu_vb_RH"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_usu_vb_RH"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_usu_vbcnvfil": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "usu_vbcnvfil": {
+			          "Target": {
+			            "Entity": "usu_vbcnvfil"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "usu_vbcnvfil"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_usu_vbcnvfils"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vbcnvfil"
+			            },
+			            "Object": {
+			              "Role": "usu_vb_RH"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vbcnvfils_have_usu_vb_RH"
+			        }
+			      ]
+			    },
+			    "x_calendario_table_has_cod__periodo": {
+			      "Binding": {
+			        "ConceptualEntity": "xCalendarioTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "x_calendario_table": {
+			          "Target": {
+			            "Entity": "x_calendario_table"
+			          }
+			        },
+			        "x_calendario_table.cod__periodo": {
+			          "Target": {
+			            "Entity": "x_calendario_table.cod__periodo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "x_calendario_table"
+			            },
+			            "Object": {
+			              "Role": "x_calendario_table.cod__periodo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_calendario_tables_have_cod__periodos"
+			        }
+			      ]
+			    },
+			    "x_calendario_table_has_periodo": {
+			      "Binding": {
+			        "ConceptualEntity": "xCalendarioTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "x_calendario_table": {
+			          "Target": {
+			            "Entity": "x_calendario_table"
+			          }
+			        },
+			        "x_calendario_table.periodo": {
+			          "Target": {
+			            "Entity": "x_calendario_table.periodo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "x_calendario_table"
+			            },
+			            "Object": {
+			              "Role": "x_calendario_table.periodo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_calendario_tables_have_periodos"
+			        }
+			      ]
+			    },
+			    "x_calendario_table_has_CALENDARIO_DAX_Mê": {
+			      "Binding": {
+			        "ConceptualEntity": "xCalendarioTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "x_calendario_table": {
+			          "Target": {
+			            "Entity": "x_calendario_table"
+			          }
+			        },
+			        "x_calendario_table.CALENDARIO_DAX_Mê": {
+			          "Target": {
+			            "Entity": "x_calendario_table.CALENDARIO_DAX_Mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "x_calendario_table"
+			            },
+			            "Object": {
+			              "Role": "x_calendario_table.CALENDARIO_DAX_Mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_calendario_tables_have_CALENDARIO_DAX_Mê"
+			        }
+			      ]
+			    },
+			    "x_calendario_table_has_CALENDARIO_DAX_Mês_abrev": {
+			      "Binding": {
+			        "ConceptualEntity": "xCalendarioTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "x_calendario_table": {
+			          "Target": {
+			            "Entity": "x_calendario_table"
+			          }
+			        },
+			        "x_calendario_table.CALENDARIO_DAX_Mês_abrev": {
+			          "Target": {
+			            "Entity": "x_calendario_table.CALENDARIO_DAX_Mês_abrev"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "x_calendario_table"
+			            },
+			            "Object": {
+			              "Role": "x_calendario_table.CALENDARIO_DAX_Mês_abrev"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_calendario_tables_have_CALENDARIO_DAX_Mês_abrevs"
+			        }
+			      ]
+			    },
+			    "x_calendario_table_has_CALENDARIO_DAX_AnoMe": {
+			      "Binding": {
+			        "ConceptualEntity": "xCalendarioTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "x_calendario_table": {
+			          "Target": {
+			            "Entity": "x_calendario_table"
+			          }
+			        },
+			        "x_calendario_table.CALENDARIO_DAX_AnoMe": {
+			          "Target": {
+			            "Entity": "x_calendario_table.CALENDARIO_DAX_AnoMe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "x_calendario_table"
+			            },
+			            "Object": {
+			              "Role": "x_calendario_table.CALENDARIO_DAX_AnoMe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_calendario_tables_have_CALENDARIO_DAX_AnoMes"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_capacidade": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.capacidade": {
+			          "Target": {
+			            "Entity": "saldo_ave.capacidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.capacidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_capacidades"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_saldoacumulado_femea": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.saldoacumulado_femea": {
+			          "Target": {
+			            "Entity": "saldo_ave.saldoacumulado_femea"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.saldoacumulado_femea"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_saldoacumulado_femeas"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_semana": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.semana": {
+			          "Target": {
+			            "Entity": "saldo_ave.semana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.semana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_semanas"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_lottipo": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.lottipo": {
+			          "Target": {
+			            "Entity": "saldo_ave.lottipo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.lottipo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_lottipos"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_lotcodalt": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.lotcodalt": {
+			          "Target": {
+			            "Entity": "saldo_ave.lotcodalt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.lotcodalt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_lotcodalts"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_ano_TEXT": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "calendario_dax.ano_TEXT": {
+			          "Target": {
+			            "Entity": "calendario_dax.ano_TEXT"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "calendario_dax.ano_TEXT"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_ano_TEXTs"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_ap": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.ap": {
+			          "Target": {
+			            "Entity": "entity__medida.ap"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ap"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_ap"
+			        }
+			      ]
+			    },
+			    "USU_VB_filial_has_entity__medida_filtro_grafic": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_VBFilial"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_VB_filial": {
+			          "Target": {
+			            "Entity": "USU_VB_filial"
+			          }
+			        },
+			        "entity__medida.filtro_grafic": {
+			          "Target": {
+			            "Entity": "entity__medida.filtro_grafic"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_VB_filial"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.filtro_grafic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_VB_filial_have_filtro_grafic"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_medida": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.medida": {
+			          "Target": {
+			            "Entity": "entity__medida.medida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.medida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_medida"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_valor_correct": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "usu_vb_RH.valor_correct": {
+			          "Target": {
+			            "Entity": "usu_vb_RH.valor_correct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "usu_vb_RH.valor_correct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_valor_correct"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_diff_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.diff_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_diff_ANO"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_diff_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.diff_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_diff_ANO"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_entity__medida_diff_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "entity__medida.diff_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_diff_ANO"
+			        }
+			      ]
+			    },
+			    "orçado_has_entity__medida_diff_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "Orçado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "orçado": {
+			          "Target": {
+			            "Entity": "orçado"
+			          }
+			        },
+			        "entity__medida.diff_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "orçado"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "orçados_have_diff_ANO"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_diff_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.diff_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_diff_ANO"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_diff_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.diff_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_diff_ANO"
+			        }
+			      ]
+			    },
+			    "orçado_has_entity__medida_total_orçado_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "Orçado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "orçado": {
+			          "Target": {
+			            "Entity": "orçado"
+			          }
+			        },
+			        "entity__medida.total_orçado_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.total_orçado_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "orçado"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_orçado_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "orçados_have_total_orçado_ANO"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_total_orçado_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.total_orçado_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.total_orçado_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_orçado_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_total_orçado_ANO"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_total_orçado_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.total_orçado_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.total_orçado_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_orçado_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_total_orçado_ANO"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_valor_geral_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.valor_geral_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.valor_geral_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.valor_geral_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_valor_geral_ANO"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_valor_geral_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.valor_geral_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.valor_geral_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.valor_geral_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_valor_geral_ANO"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_entity__medida_valor_geral_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "entity__medida.valor_geral_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.valor_geral_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.valor_geral_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_valor_geral_ANO"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_valor_geral_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.valor_geral_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.valor_geral_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.valor_geral_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_valor_geral_ANO"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_valor_geral_ANO": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.valor_geral_ANO": {
+			          "Target": {
+			            "Entity": "entity__medida.valor_geral_ANO"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.valor_geral_ANO"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_valor_geral_ANO"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_diff_orçado_vs_real": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.diff_orçado_vs_real": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_orçado_vs_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_orçado_vs_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_diff_orçado_vs_real"
+			        }
+			      ]
+			    },
+			    "orçado_has_entity__medida_diff_orçado_vs_real": {
+			      "Binding": {
+			        "ConceptualEntity": "Orçado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "orçado": {
+			          "Target": {
+			            "Entity": "orçado"
+			          }
+			        },
+			        "entity__medida.diff_orçado_vs_real": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_orçado_vs_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "orçado"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_orçado_vs_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "orçados_have_diff_orçado_vs_real"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_diff_orçado_vs_real": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.diff_orçado_vs_real": {
+			          "Target": {
+			            "Entity": "entity__medida.diff_orçado_vs_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.diff_orçado_vs_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_diff_orçado_vs_real"
+			        }
+			      ]
+			    },
+			    "orçado_has_valor": {
+			      "Binding": {
+			        "ConceptualEntity": "Orçado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "orçado": {
+			          "Target": {
+			            "Entity": "orçado"
+			          }
+			        },
+			        "orçado.valor": {
+			          "Target": {
+			            "Entity": "orçado.valor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "orçado"
+			            },
+			            "Object": {
+			              "Role": "orçado.valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "orçados_have_valor"
+			        }
+			      ]
+			    },
+			    "orçado_has_desc": {
+			      "Binding": {
+			        "ConceptualEntity": "Orçado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "orçado": {
+			          "Target": {
+			            "Entity": "orçado"
+			          }
+			        },
+			        "orçado.desc": {
+			          "Target": {
+			            "Entity": "orçado.desc"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "orçado"
+			            },
+			            "Object": {
+			              "Role": "orçado.desc"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "orçados_have_descs"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_ytd": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.ytd": {
+			          "Target": {
+			            "Entity": "entity__medida.ytd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ytd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_ytd"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_ytd": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.ytd": {
+			          "Target": {
+			            "Entity": "entity__medida.ytd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ytd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_ytd"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_ytd": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.ytd": {
+			          "Target": {
+			            "Entity": "entity__medida.ytd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ytd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_ytd"
+			        }
+			      ]
+			    },
+			    "orçado_has_entity__medida_total_orçado": {
+			      "Binding": {
+			        "ConceptualEntity": "Orçado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "orçado": {
+			          "Target": {
+			            "Entity": "orçado"
+			          }
+			        },
+			        "entity__medida.total_orçado": {
+			          "Target": {
+			            "Entity": "entity__medida.total_orçado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "orçado"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_orçado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "orçados_have_total_orçado"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_total_orçado": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.total_orçado": {
+			          "Target": {
+			            "Entity": "entity__medida.total_orçado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_orçado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_total_orçado"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_apddata": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.apddata": {
+			          "Target": {
+			            "Entity": "saldo_ave.apddata"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.apddata"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_apddatas"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_lindescricao": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.lindescricao": {
+			          "Target": {
+			            "Entity": "saldo_ave.lindescricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.lindescricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_lindescricaos"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_lotnumero": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.lotnumero": {
+			          "Target": {
+			            "Entity": "saldo_ave.lotnumero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.lotnumero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_lotnumeros"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_filcodigo": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.filcodigo": {
+			          "Target": {
+			            "Entity": "saldo_ave.filcodigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.filcodigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_filcodigos"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_empcodigo": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "saldo_ave.empcodigo": {
+			          "Target": {
+			            "Entity": "saldo_ave.empcodigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "saldo_ave.empcodigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_empcodigos"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_total_aves_por_func": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.total_aves_por_func": {
+			          "Target": {
+			            "Entity": "entity__medida.total_aves_por_func"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_aves_por_func"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_total_aves_por_func"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_entity__medida_total_aves_por_func": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "entity__medida.total_aves_por_func": {
+			          "Target": {
+			            "Entity": "entity__medida.total_aves_por_func"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_aves_por_func"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_total_aves_por_func"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_entity__medida_total_aves": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "entity__medida.total_aves": {
+			          "Target": {
+			            "Entity": "entity__medida.total_aves"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_aves"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_total_aves"
+			        }
+			      ]
+			    },
+			    "x_parametro_has_x_parametro": {
+			      "Binding": {
+			        "ConceptualEntity": "xParametro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "x_parametro": {
+			          "Target": {
+			            "Entity": "x_parametro"
+			          }
+			        },
+			        "x_parametro.x_parametro": {
+			          "Target": {
+			            "Entity": "x_parametro.x_parametro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "x_parametro"
+			            },
+			            "Object": {
+			              "Role": "x_parametro.x_parametro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_parametros_have_x_parametros"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "x_parametro"
+			            },
+			            "Name": {
+			              "Role": "x_parametro.x_parametro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_parametros_are_names_IDs_of_x_parametros"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_titcar": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.titcar": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.titcar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.titcar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_titcars"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_codcar": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.codcar": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.codcar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.codcar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_codcars"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_tipsex": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.tipsex": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.tipsex"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.tipsex"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_tipsexes"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_dessit": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.dessit": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.dessit"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.dessit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_dessits"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_sitafa": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.sitafa": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.sitafa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.sitafa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_sitafas"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_datafa": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.datafa": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.datafa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.datafa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_datafas"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_datadm": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.datadm": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.datadm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.datadm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_datadms"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_codfil": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.codfil": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.codfil"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.codfil"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_codfils"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_nomfun": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.nomfun": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.nomfun"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.nomfun"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_nomfuns"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_numcad": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.numcad": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.numcad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.numcad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_numcads"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_tipcol": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.tipcol": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.tipcol"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.tipcol"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_tipcols"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_numemp": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "USU_vbrhcolab.numemp": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab.numemp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "USU_vbrhcolab.numemp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_numemps"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_mes_atual": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "calendario_dax.mes_atual": {
+			          "Target": {
+			            "Entity": "calendario_dax.mes_atual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "calendario_dax.mes_atual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_mes_atuals"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_headcount_jovem_aprendiz": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.headcount_jovem_aprendiz": {
+			          "Target": {
+			            "Entity": "entity__medida.headcount_jovem_aprendiz"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.headcount_jovem_aprendiz"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_headcount_jovem_aprendiz"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_mes_maior_media_salarial": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.mes_maior_media_salarial": {
+			          "Target": {
+			            "Entity": "entity__medida.mes_maior_media_salarial"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.mes_maior_media_salarial"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_mes_maior_media_salarial"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_media_ano_turnover": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.media_ano_turnover": {
+			          "Target": {
+			            "Entity": "entity__medida.media_ano_turnover"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.media_ano_turnover"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_media_ano_turnover"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_media_ano_turnover": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.media_ano_turnover": {
+			          "Target": {
+			            "Entity": "entity__medida.media_ano_turnover"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.media_ano_turnover"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_media_ano_turnover"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_turnover_mes_aterior": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.turnover_mes_aterior": {
+			          "Target": {
+			            "Entity": "entity__medida.turnover_mes_aterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.turnover_mes_aterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_turnover_mes_aterior"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_turnover_mes_aterior": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.turnover_mes_aterior": {
+			          "Target": {
+			            "Entity": "entity__medida.turnover_mes_aterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.turnover_mes_aterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_turnover_mes_aterior"
+			        }
+			      ]
+			    },
+			    "x_calendario_table_has_entity__medida_drecorreto": {
+			      "Binding": {
+			        "ConceptualEntity": "xCalendarioTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "x_calendario_table": {
+			          "Target": {
+			            "Entity": "x_calendario_table"
+			          }
+			        },
+			        "entity__medida.drecorreto": {
+			          "Target": {
+			            "Entity": "entity__medida.drecorreto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "x_calendario_table"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.drecorreto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "x_calendario_tables_have_drecorreto"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_drecorreto": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.drecorreto": {
+			          "Target": {
+			            "Entity": "entity__medida.drecorreto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.drecorreto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_drecorreto"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_drecorreto": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.drecorreto": {
+			          "Target": {
+			            "Entity": "entity__medida.drecorreto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.drecorreto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_drecorreto"
+			        }
+			      ]
+			    },
+			    "saldo_ave_has_entity__medida_drecorreto": {
+			      "Binding": {
+			        "ConceptualEntity": "Saldo Aves"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "saldo_ave": {
+			          "Target": {
+			            "Entity": "saldo_ave"
+			          }
+			        },
+			        "entity__medida.drecorreto": {
+			          "Target": {
+			            "Entity": "entity__medida.drecorreto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "saldo_ave"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.drecorreto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "saldo_aves_have_drecorreto"
+			        }
+			      ]
+			    },
+			    "orçado_has_entity__medida_drecorreto": {
+			      "Binding": {
+			        "ConceptualEntity": "Orçado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "orçado": {
+			          "Target": {
+			            "Entity": "orçado"
+			          }
+			        },
+			        "entity__medida.drecorreto": {
+			          "Target": {
+			            "Entity": "entity__medida.drecorreto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "orçado"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.drecorreto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "orçados_have_drecorreto"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_drecorreto": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.drecorreto": {
+			          "Target": {
+			            "Entity": "entity__medida.drecorreto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.drecorreto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_drecorreto"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_drecorreto": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.drecorreto": {
+			          "Target": {
+			            "Entity": "entity__medida.drecorreto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.drecorreto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_drecorreto"
+			        }
+			      ]
+			    },
+			    "USU_VB_filial_has_entity__medida_titulo_grafico": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_VBFilial"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_VB_filial": {
+			          "Target": {
+			            "Entity": "USU_VB_filial"
+			          }
+			        },
+			        "entity__medida.titulo_grafico": {
+			          "Target": {
+			            "Entity": "entity__medida.titulo_grafico"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_VB_filial"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.titulo_grafico"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_VB_filial_have_titulo_grafico"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_total_geral_mes_aterior": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.total_geral_mes_aterior": {
+			          "Target": {
+			            "Entity": "entity__medida.total_geral_mes_aterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_geral_mes_aterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_total_geral_mes_aterior"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_total_geral_mes_aterior": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.total_geral_mes_aterior": {
+			          "Target": {
+			            "Entity": "entity__medida.total_geral_mes_aterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_geral_mes_aterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_total_geral_mes_aterior"
+			        }
+			      ]
+			    },
+			    "usu_vb_RH_has_entity__medida_salario_médio": {
+			      "Binding": {
+			        "ConceptualEntity": "usu_vbRH"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "usu_vb_RH": {
+			          "Target": {
+			            "Entity": "usu_vb_RH"
+			          }
+			        },
+			        "entity__medida.salario_médio": {
+			          "Target": {
+			            "Entity": "entity__medida.salario_médio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "usu_vb_RH"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.salario_médio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "usu_vb_RH_have_salario_médio"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_salario_médio": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.salario_médio": {
+			          "Target": {
+			            "Entity": "entity__medida.salario_médio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.salario_médio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_salario_médio"
+			        }
+			      ]
+			    },
+			    "conexao_has_entity__medida_salario_médio": {
+			      "Binding": {
+			        "ConceptualEntity": "Conexao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "conexao": {
+			          "Target": {
+			            "Entity": "conexao"
+			          }
+			        },
+			        "entity__medida.salario_médio": {
+			          "Target": {
+			            "Entity": "entity__medida.salario_médio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "conexao"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.salario_médio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "conexaos_have_salario_médio"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_salario_médio": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.salario_médio": {
+			          "Target": {
+			            "Entity": "entity__medida.salario_médio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.salario_médio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_salario_médio"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_movimento": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.movimento": {
+			          "Target": {
+			            "Entity": "entity__medida.movimento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.movimento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_movimento"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_demitidos": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.demitidos": {
+			          "Target": {
+			            "Entity": "entity__medida.demitidos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.demitidos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_demitidos"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_turnover": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.turnover": {
+			          "Target": {
+			            "Entity": "entity__medida.turnover"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.turnover"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_turnover"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_turnover": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.turnover": {
+			          "Target": {
+			            "Entity": "entity__medida.turnover"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.turnover"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_turnover"
+			        }
+			      ]
+			    },
+			    "USU_vbrhcolab_has_entity__medida_headcount": {
+			      "Binding": {
+			        "ConceptualEntity": "USU_Vbrhcolab"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "USU_vbrhcolab": {
+			          "Target": {
+			            "Entity": "USU_vbrhcolab"
+			          }
+			        },
+			        "entity__medida.headcount": {
+			          "Target": {
+			            "Entity": "entity__medida.headcount"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "USU_vbrhcolab"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.headcount"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "USU_vbrhcolabs_have_headcount"
+			        }
+			      ]
+			    },
+			    "calendario_dax_has_entity__medida_headcount": {
+			      "Binding": {
+			        "ConceptualEntity": "CALENDARIO DAX"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario_dax": {
+			          "Target": {
+			            "Entity": "calendario_dax"
+			          }
+			        },
+			        "entity__medida.headcount": {
+			          "Target": {
+			            "Entity": "entity__medida.headcount"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario_dax"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.headcount"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calendario_dax_have_headcount"
+			        }
+			      ]
+			    },
 			    "entity__medida_has_col_blank": {
 			      "Binding": {
 			        "ConceptualEntity": "_Medidas"
@@ -2646,20 +7741,20 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "usu_vb_RH_has_entity__medida_medida": {
+			    "USU_vbrhcolab_has_entity__medida_contratados": {
 			      "Binding": {
-			        "ConceptualEntity": "usu_vbRH"
+			        "ConceptualEntity": "USU_Vbrhcolab"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "usu_vb_RH": {
+			        "USU_vbrhcolab": {
 			          "Target": {
-			            "Entity": "usu_vb_RH"
+			            "Entity": "USU_vbrhcolab"
 			          }
 			        },
-			        "entity__medida.medida": {
+			        "entity__medida.contratados": {
 			          "Target": {
-			            "Entity": "entity__medida.medida"
+			            "Entity": "entity__medida.contratados"
 			          }
 			        }
 			      },
@@ -2667,32 +7762,32 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "usu_vb_RH"
+			              "Role": "USU_vbrhcolab"
 			            },
 			            "Object": {
-			              "Role": "entity__medida.medida"
+			              "Role": "entity__medida.contratados"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "usu_vb_RH_have_medida"
+			          "ID": "USU_vbrhcolabs_have_contratados"
 			        }
 			      ]
 			    },
-			    "conexao_has_entity__medida_medida": {
+			    "USU_vbrhcolab_has_entity__medida_total_funcionarios": {
 			      "Binding": {
-			        "ConceptualEntity": "Conexao"
+			        "ConceptualEntity": "USU_Vbrhcolab"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "conexao": {
+			        "USU_vbrhcolab": {
 			          "Target": {
-			            "Entity": "conexao"
+			            "Entity": "USU_vbrhcolab"
 			          }
 			        },
-			        "entity__medida.medida": {
+			        "entity__medida.total_funcionarios": {
 			          "Target": {
-			            "Entity": "entity__medida.medida"
+			            "Entity": "entity__medida.total_funcionarios"
 			          }
 			        }
 			      },
@@ -2700,15 +7795,15 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "conexao"
+			              "Role": "USU_vbrhcolab"
 			            },
 			            "Object": {
-			              "Role": "entity__medida.medida"
+			              "Role": "entity__medida.total_funcionarios"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "conexaos_have_medida"
+			          "ID": "USU_vbrhcolabs_have_total_funcionarios"
 			        }
 			      ]
 			    },
@@ -5458,15 +10553,15 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "usu_vb_RH_has_usu_vbcnvfil": {
+			    "orçado_has_usu_vbcnvfil": {
 			      "Binding": {
-			        "ConceptualEntity": "usu_vbRH"
+			        "ConceptualEntity": "Orçado"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "usu_vb_RH": {
+			        "orçado": {
 			          "Target": {
-			            "Entity": "usu_vb_RH"
+			            "Entity": "orçado"
 			          }
 			        },
 			        "usu_vbcnvfil": {
@@ -5479,7 +10574,7 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "usu_vb_RH"
+			              "Role": "orçado"
 			            },
 			            "Object": {
 			              "Role": "usu_vbcnvfil"
@@ -5487,7 +10582,7 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "usu_vb_RH_have_usu_vbcnvfils"
+			          "ID": "orçados_have_usu_vbcnvfils"
 			        },
 			        {
 			          "Attribute": {
@@ -5495,24 +10590,24 @@ cultureInfo pt-BR
 			              "Role": "usu_vbcnvfil"
 			            },
 			            "Object": {
-			              "Role": "usu_vb_RH"
+			              "Role": "orçado"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "usu_vbcnvfils_have_usu_vb_RH"
+			          "ID": "usu_vbcnvfils_have_orçados"
 			        }
 			      ]
 			    },
-			    "usu_vb_RH_has_conexao": {
+			    "orçado_has_conexao": {
 			      "Binding": {
-			        "ConceptualEntity": "usu_vbRH"
+			        "ConceptualEntity": "Orçado"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "usu_vb_RH": {
+			        "orçado": {
 			          "Target": {
-			            "Entity": "usu_vb_RH"
+			            "Entity": "orçado"
 			          }
 			        },
 			        "conexao": {
@@ -5521,7 +10616,7 @@ cultureInfo pt-BR
 			          },
 			          "Nouns": [
 			            {
-			              "cod. conta nv.5": {
+			              "codlv 5": {
 			                "State": "Generated"
 			              }
 			            }
@@ -5532,7 +10627,7 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "usu_vb_RH"
+			              "Role": "orçado"
 			            },
 			            "Object": {
 			              "Role": "conexao"
@@ -5540,7 +10635,7 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "usu_vb_RH_have_conexaos"
+			          "ID": "orçados_have_conexaos"
 			        },
 			        {
 			          "Attribute": {
@@ -5548,65 +10643,45 @@ cultureInfo pt-BR
 			              "Role": "conexao"
 			            },
 			            "Object": {
-			              "Role": "usu_vb_RH"
+			              "Role": "orçado"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "conexaos_have_usu_vb_RH"
+			          "ID": "conexaos_have_orçados"
 			        }
 			      ]
 			    },
-			    "usu_vbcnvfil_has_USU_VB_filial": {
+			    "orçado_has_calendario_dax": {
 			      "Binding": {
-			        "ConceptualEntity": "usu_vbcnvfil"
+			        "ConceptualEntity": "Orçado"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "usu_vbcnvfil": {
+			        "orçado": {
 			          "Target": {
-			            "Entity": "usu_vbcnvfil"
+			            "Entity": "orçado"
 			          }
 			        },
-			        "USU_VB_filial": {
+			        "calendario_dax": {
 			          "Target": {
-			            "Entity": "USU_VB_filial"
-			          },
-			          "Nouns": [
-			            {
-			              "emp nov": {
-			                "State": "Generated"
-			              }
-			            }
-			          ]
+			            "Entity": "calendario_dax"
+			          }
 			        }
 			      },
 			      "Phrasings": [
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "usu_vbcnvfil"
+			              "Role": "orçado"
 			            },
 			            "Object": {
-			              "Role": "USU_VB_filial"
+			              "Role": "calendario_dax"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "usu_vbcnvfils_have_USU_VB_filial"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "USU_VB_filial"
-			            },
-			            "Object": {
-			              "Role": "usu_vbcnvfil"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "USU_VB_filial_have_usu_vbcnvfils"
+			          "ID": "orçados_have_calendario_dax"
 			        }
 			      ]
 			    }

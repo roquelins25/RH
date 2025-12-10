@@ -18,7 +18,7 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop"]
 
-annotation PBI_QueryOrder = ["usu_vbRH","USU_Vbrhcolab","_Medidas","Conexao","usu_vbcnvfil","USU_VBFilial"]
+annotation PBI_QueryOrder = ["Orçado","usu_vbRH","USU_Vbrhcolab","_Medidas","Conexao","usu_vbcnvfil","USU_VBFilial","Saldo Aves"]
 
 ref table usu_vbRH
 ref table _Medidas
@@ -28,6 +28,9 @@ ref table usu_vbcnvfil
 ref table USU_VBFilial
 ref table USU_Vbrhcolab
 ref table xParametro
+ref table 'Saldo Aves'
+ref table Orçado
+ref table xCalendarioTable
 
 ref cultureInfo pt-BR
 

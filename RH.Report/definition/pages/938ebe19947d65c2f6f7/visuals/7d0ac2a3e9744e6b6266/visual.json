@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "7d0ac2a3e9744e6b6266",
   "position": {
     "x": 534.16458852867834,
     "y": 69.127182044887775,
     "z": 5000,
     "height": 61.047381546134659,
-    "width": 211.87032418952617
+    "width": 211.87032418952617,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -189,23 +190,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "bb575ac24906386f1b1e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Salario Médio"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "d957d433d412f8728d4d",
   "position": {
     "x": 91.571072319201988,
     "y": 210.07481296758104,
     "z": 7000,
     "height": 74.51371571072319,
-    "width": 211.87032418952617
+    "width": 211.87032418952617,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "slicer",
@@ -14,21 +15,6 @@
       "queryState": {
         "Values": {
           "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CALENDARIO DAX"
-                    }
-                  },
-                  "Property": "Ano"
-                }
-              },
-              "queryRef": "CALENDARIO DAX.Ano",
-              "nativeQueryRef": "Ano",
-              "active": true
-            },
             {
               "field": {
                 "Column": {
@@ -56,45 +42,13 @@
         "levels": [
           {
             "queryRefs": [
-              "CALENDARIO DAX.Ano"
-            ],
-            "isCollapsed": true,
-            "identityKeys": [
-              {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CALENDARIO DAX"
-                    }
-                  },
-                  "Property": "Ano"
-                }
-              }
-            ],
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
               "CALENDARIO DAX.Ano-Mes"
             ],
             "isCollapsed": true,
             "isPinned": true
           }
         ],
-        "root": {
-          "children": [
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "2025L"
-                  }
-                }
-              ],
-              "isToggled": true
-            }
-          ]
-        }
+        "root": {}
       }
     ],
     "objects": {
@@ -136,7 +90,7 @@
                                   "Source": "c"
                                 }
                               },
-                              "Property": "Ano"
+                              "Property": "Ano-Mes"
                             }
                           }
                         ],
@@ -144,60 +98,10 @@
                           [
                             {
                               "Literal": {
-                                "Value": "2025L"
+                                "Value": "'out-25'"
                               }
                             }
                           ]
-                        ]
-                      }
-                    },
-                    "Annotations": {
-                      "filterExpressionMetadata": {
-                        "expressions": [
-                          {
-                            "Column": {
-                              "Expression": {
-                                "SourceRef": {
-                                  "Entity": "CALENDARIO DAX"
-                                }
-                              },
-                              "Property": "Ano"
-                            }
-                          }
-                        ],
-                        "decomposedIdentities": {
-                          "values": [
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "2025L"
-                                    }
-                                  }
-                                ]
-                              }
-                            ]
-                          ],
-                          "columns": [
-                            {
-                              "value": {
-                                "Column": {
-                                  "Expression": {
-                                    "SourceRef": {
-                                      "Entity": "CALENDARIO DAX"
-                                    }
-                                  },
-                                  "Property": "Ano"
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        "valueMap": [
-                          {
-                            "0": "2025"
-                          }
                         ]
                       }
                     }
@@ -269,6 +173,7 @@
             }
           ]
         },
+        "howCreated": "User",
         "objects": {
           "general": [
             {
@@ -284,20 +189,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "6c83ee1eecb7b73c5b7f",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CALENDARIO DAX"
-              }
-            },
-            "Property": "Ano-Mes"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

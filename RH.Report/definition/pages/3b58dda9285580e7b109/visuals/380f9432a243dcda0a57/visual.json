@@ -1,0 +1,129 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "380f9432a243dcda0a57",
+  "position": {
+    "x": 960.28103044496481,
+    "y": 389.50819672131149,
+    "z": 3001,
+    "height": 330.49180327868851,
+    "width": 230.1639344262295
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "autoSelectVisualType": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "usu_vbcnvfil"
+                    }
+                  },
+                  "Property": "EmpNov"
+                }
+              },
+              "queryRef": "usu_vbcnvfil.EmpNov",
+              "nativeQueryRef": "EmpNov"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "usu_vbcnvfil"
+                    }
+                  },
+                  "Property": "EmpRH"
+                }
+              },
+              "queryRef": "usu_vbcnvfil.EmpRH",
+              "nativeQueryRef": "EmpRH"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "usu_vbcnvfil"
+                    }
+                  },
+                  "Property": "EmpOri"
+                }
+              },
+              "queryRef": "usu_vbcnvfil.EmpOri",
+              "nativeQueryRef": "EmpOri"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "usu_vbcnvfil"
+                  }
+                },
+                "Property": "EmpNov"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "99e32905033057e8c097",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "usu_vbcnvfil"
+              }
+            },
+            "Property": "EmpRH"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "816667ba6601351be650",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "usu_vbcnvfil"
+              }
+            },
+            "Property": "EmpOri"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "908b13c78d44d78a7527",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "usu_vbcnvfil"
+              }
+            },
+            "Property": "EmpNov"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

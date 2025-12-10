@@ -166,13 +166,9 @@ table USU_VBFilial
 		queryGroup: Dimensões
 		source =
 				let
-				    Fonte = PowerPlatform.Dataflows(null),
-				    Workspaces = Fonte{[Id="Workspaces"]}[Data],
-				    #"599a4655-03c6-442c-a425-a47d476d3c76" = Workspaces{[workspaceId="599a4655-03c6-442c-a425-a47d476d3c76"]}[Data],
-				    #"bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e" = #"599a4655-03c6-442c-a425-a47d476d3c76"{[dataflowId="bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e"]}[Data],
-				    USU_VBFilial_ = #"bdcb3c46-fe16-42fe-a4ce-0f0d3dd6321e"{[entity="USU_VBFilial",version=""]}[Data]
+				    Fonte = Sql.Database("192.168.5.13", "sapiens", [Query="select * from usu_vbfilial", CommandTimeout=#duration(0, 2, 0, 0)])
 				in
-				    USU_VBFilial_
+				    Fonte
 
 	annotation PBI_NavigationStepName = Navegação
 

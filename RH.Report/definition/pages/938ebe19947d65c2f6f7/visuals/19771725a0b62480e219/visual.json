@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "19771725a0b62480e219",
   "position": {
     "x": 0.31636971451754736,
     "y": 0,
     "z": 0,
     "height": 229.82543640897754,
-    "width": 946.23441396508724
+    "width": 946.23441396508724,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "lineChart",
@@ -766,65 +767,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "7016421abf1c9df085d3",
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "524597a05a65e290d315",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CALENDARIO DAX"
-              }
-            },
-            "Property": "Ano-Mes"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "05d370f88ec2a2162a25",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "$ Valor Grafic Proventos"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "540aa42104405516fb15",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "$ Valor Grafic Total"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "d58477f9191758529cb6",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "$ Valor Grafic Recisoes"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
-  }
+  "parentGroupName": "7016421abf1c9df085d3"
 }

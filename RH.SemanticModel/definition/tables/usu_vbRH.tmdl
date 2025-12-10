@@ -293,6 +293,29 @@ table usu_vbRH
 
 		annotation SummarizationSetBy = Automatic
 
+	column ValorCorrect = ```
+			
+			// Processo Trabalhista menor que zero deve zerar
+			IF(
+			    usu_vbRH[Cod. Conta Nv.5] IN{
+			        "40010010030109",
+			        "40010010030006",
+			        "40010010120008",
+			        "50010060010008",
+			        "40010010120009",
+			        "50010060010022",
+			        "50010010020007",
+			        "50010010020212"
+			 } && usu_vbRH[Valor] < 0, BLANK() , usu_vbRH[Valor] )
+			
+			```
+		lineageTag: c602fc85-ebe8-42d4-ae6f-f9afc6e94ced
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	partition usu_vbRH = m
 		mode: import
 		queryGroup: Fatos

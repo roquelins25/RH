@@ -41,7 +41,7 @@ table xParametro
 		source =
 				{
 				    ("Turnover", NAMEOF('_Medidas'[TURNOVER]), 0),
-				    ("Headcount", NAMEOF('_Medidas'[Headcount]), 1),
+				    ("Headcount", NAMEOF('_Medidas'[Total Funcionarios]), 1),
 				    ("Salario Médio", NAMEOF('_Medidas'[Salario Médio]), 2)
 				}
 

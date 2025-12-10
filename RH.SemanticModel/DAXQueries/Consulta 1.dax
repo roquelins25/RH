@@ -1,7 +1,12 @@
 EVALUATE
-FILTER(
-SUMMARIZE(
-	usu_vbRH,
-	usu_vbRH[Cod. Conta Nv.5],
-	usu_vbRH[Descr. Conta Nv.5] ),
-CONTAINS( usu_vbRH, usu_vbRH[Descr. Conta Nv.5] , "Cursos e Treinamentos" ) )
+VAR vUltimaData = DATE(2025,11,31)
+VAR vPrimeiraData =  EDATE( vUltimaData, - 3 ) + 1
+VAR vTabelaFiltro = FILTER( 'CALENDARIO DAX', 'CALENDARIO DAX'[Date] >= vPrimeiraData && 'CALENDARIO DAX'[Date] <= vUltimaData )
+VAR vTESTE =
+    SUMMARIZE(
+        'CALENDARIO DAX',
+        'CALENDARIO DAX'[Date],
+        'CALENDARIO DAX'[Ano-Mes],
+        "@Total", [Headcount] )
+RETURN
+vTESTE

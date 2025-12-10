@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "7271871d783d96017e9a",
   "position": {
     "x": 752.31920199501246,
     "y": 69.127182044887775,
     "z": 6000,
     "height": 61.047381546134659,
-    "width": 211.87032418952617
+    "width": 211.87032418952617,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -185,20 +186,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "80d28e35798a9963e9f1",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "TURNOVER"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "8b23dd3006e417e0298c",
         "field": {

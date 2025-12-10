@@ -13,7 +13,7 @@ table 'CALENDARIO DAX'
 	column Ano
 		formatString: 0
 		lineageTag: 0657e64d-b5ac-4e04-ab7c-3d3c08e3e377
-		summarizeBy: none
+		summarizeBy: sum
 		isNameInferred
 		sourceColumn: [Ano]
 
@@ -22,7 +22,7 @@ table 'CALENDARIO DAX'
 	column Mês
 		formatString: 0
 		lineageTag: 1ec15cfd-02f1-4c04-90c6-60c36866be74
-		summarizeBy: none
+		summarizeBy: sum
 		isNameInferred
 		sourceColumn: [Mês]
 
@@ -48,7 +48,7 @@ table 'CALENDARIO DAX'
 	column trimestre
 		formatString: 0
 		lineageTag: fe2c7fe5-491c-419c-b2d0-610c4a55314c
-		summarizeBy: none
+		summarizeBy: sum
 		isNameInferred
 		sourceColumn: [trimestre]
 
@@ -65,7 +65,7 @@ table 'CALENDARIO DAX'
 	column Dia
 		formatString: 0
 		lineageTag: e6899df2-7125-4772-ab9d-9568840405ee
-		summarizeBy: none
+		summarizeBy: sum
 		isNameInferred
 		sourceColumn: [Dia]
 
@@ -105,6 +105,14 @@ table 'CALENDARIO DAX'
 
 		annotation SummarizationSetBy = Automatic
 
+	column AnoTEXT
+		lineageTag: 58ffebdf-0b03-42f2-9f3f-5e381c1a9c2b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AnoTEXT]
+
+		annotation SummarizationSetBy = Automatic
+
 	partition 'CALENDARIO DAX' = calculated
 		mode: import
 		source =
@@ -135,7 +143,8 @@ table 'CALENDARIO DAX'
 				            7,"Sabado"),
 				        "Ano-Mes",FORMAT([Date],"mmm","PT-BR")&"-"&RIGHT(YEAR([Date]),2),
 				        "AnoMesOrdem", YEAR( [Date] )*100 + MONTH([Date]),
-				        "MesAtual", IF( YEAR( [Date] ) = YEAR( TODAY() ) && MONTH( [Date] ) = MONTH( TODAY() ), "S", "N" )
+				        "MesAtual", IF( YEAR( [Date] ) = YEAR( TODAY() ) && MONTH( [Date] ) = MONTH( TODAY() ), "S", "N" ),
+				        "AnoTEXT", FORMAT( YEAR( [Date] ), "" )
 				        )
 
 	annotation PBI_Id = af5c61feae9e4637b116e0259856b21b
