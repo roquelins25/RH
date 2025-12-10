@@ -3445,25 +3445,6 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "saldo_ave.empfil": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "Saldo Aves",
-			          "ConceptualProperty": "empfil"
-			        }
-			      },
-			      "State": "Generated",
-			      "Visibility": {
-			        "Value": "Hidden"
-			      },
-			      "Terms": [
-			        {
-			          "empfil": {
-			            "State": "Generated"
-			          }
-			        }
-			      ]
-			    },
 			    "saldo_ave.filcodigo": {
 			      "Definition": {
 			        "Binding": {
@@ -4321,22 +4302,6 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.475
-			          }
-			        }
-			      ]
-			    },
-			    "saldo_ave.lotcodalt": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "Saldo Aves",
-			          "ConceptualProperty": "lotcodalt"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "lotcodalt": {
-			            "State": "Generated"
 			          }
 			        }
 			      ]

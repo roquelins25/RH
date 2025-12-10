@@ -89,12 +89,12 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "TURNOVER"
+                  "Property": "Total Funcionarios"
                 }
               },
-              "queryRef": "_Medidas.TURNOVER",
-              "nativeQueryRef": "Turnover",
-              "displayName": "Turnover"
+              "queryRef": "_Medidas.Total Funcionarios",
+              "nativeQueryRef": "Headcount1",
+              "displayName": "Headcount"
             }
           ],
           "fieldParameters": [

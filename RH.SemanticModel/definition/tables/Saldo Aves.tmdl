@@ -10,14 +10,6 @@ table 'Saldo Aves'
 
 		annotation SummarizationSetBy = Automatic
 
-	column empfil
-		dataType: string
-		lineageTag: 82974fc7-92b3-4a12-8541-00d194dc7d5d
-		summarizeBy: none
-		sourceColumn: empfil
-
-		annotation SummarizationSetBy = Automatic
-
 	column filcodigo
 		dataType: int64
 		formatString: 0
@@ -54,14 +46,6 @@ table 'Saldo Aves'
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
-
-	column lotcodalt
-		dataType: string
-		lineageTag: c4ae36d1-f280-4f99-9cab-69f4ee400148
-		summarizeBy: none
-		sourceColumn: lotcodalt
-
-		annotation SummarizationSetBy = Automatic
 
 	column lottipo
 		dataType: int64
@@ -101,12 +85,37 @@ table 'Saldo Aves'
 
 		annotation SummarizationSetBy = Automatic
 
+	column avidescricao
+		dataType: string
+		lineageTag: a421e3ad-e886-4576-b206-c6821ddeaaf5
+		summarizeBy: none
+		sourceColumn: avidescricao
+
+		annotation SummarizationSetBy = Automatic
+
+	column lintipo
+		dataType: int64
+		formatString: 0
+		lineageTag: abbe8bad-9658-47ad-ac2e-ff8d2e74f371
+		summarizeBy: sum
+		sourceColumn: lintipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_empfil
+		dataType: string
+		lineageTag: f0a82fe1-4370-4b42-8e72-d7031e24203b
+		summarizeBy: none
+		sourceColumn: id_empfil
+
+		annotation SummarizationSetBy = Automatic
+
 	partition 'Saldo Aves' = m
 		mode: import
 		queryGroup: Fatos
 		source =
 				let
-				    Fonte = Odbc.Query("dsn=PostgreSQL35W", "SELECT#(lf)    t.empcodigo,#(lf)    t.filcodigo,#(lf)    concat_ws('_',t.empcodigo , t.filcodigo )as empfil,#(lf)    t.lotcodalt,#(lf)    lin.lindescricao,#(lf)    t.lotnumero,#(lf)    data.apddata,#(lf)    t.lottipo,#(lf)    ROUND((data.apddata - t.lotdatainicio) / 7.0)-1 AS semana,#(lf)#(lf)    (#(lf)        COALESCE((#(lf)            SELECT SUM(s.qtdfemea)#(lf)            FROM wga.tbsaldoavelote s#(lf)            WHERE s.empcodigo = t.empcodigo #(lf)              AND s.filcodigo = t.filcodigo #(lf)              AND s.lotnumero = t.lotnumero#(lf)              AND s.lcrdata <= data.apddata#(lf)        ), 0.01)#(lf)        -#(lf)        COALESCE((#(lf)            SELECT SUM(m.aplmortalidadefemea)#(lf)            FROM wga.tbavemorte m#(lf)            WHERE m.empcodigo = t.empcodigo#(lf)              AND m.filcodigo = t.filcodigo#(lf)              AND m.lotnumero = t.lotnumero#(lf)              AND m.apddata <= data.apddata#(lf)        ), 0)#(lf)    ) AS saldoacumulado_femea,#(lf)    #(lf)   /* (#(lf)        COALESCE((#(lf)            SELECT SUM(s.qtdmacho)#(lf)            FROM wga.tbsaldoavelote s#(lf)            WHERE s.empcodigo = t.empcodigo #(lf)              AND s.filcodigo = t.filcodigo #(lf)              AND s.lotnumero = t.lotnumero#(lf)              AND s.lcrdata <= data.apddata#(lf)        ), 0.01)#(lf)        -#(lf)        COALESCE((#(lf)            SELECT SUM(m.aplmortalidademacho)#(lf)            FROM wga.tbavemorte m#(lf)            WHERE m.empcodigo = t.empcodigo#(lf)              AND m.filcodigo = t.filcodigo#(lf)              AND m.lotnumero = t.lotnumero#(lf)              AND m.apddata <= data.apddata#(lf)        ), 0)#(lf)    ) AS saldoacumulado_macho,*/#(lf)    #(lf)    aviario.aviquantidade capacidade#(lf)    #(lf)FROM wga.tblote t #(lf)LEFT JOIN wga.tblinhagem lin #(lf)    ON lin.stacodigo = t.stacodigo #(lf)   AND lin.lincodigo = t.lincodigo#(lf)   #(lf)LEFT JOIN wga.tbgranja granja #(lf)    ON granja.empcodigo = t.empcodigo #(lf)   AND granja.filcodigo = t.filcodigo #(lf)   AND granja.itdcodigo = t.itdcodigo#(lf)   #(lf)LEFT JOIN wga.tbapontamentolotedata data #(lf)    ON data.empcodigo = t.empcodigo #(lf)   AND data.filcodigo = t.filcodigo #(lf)   AND data.lotnumero = t.lotnumero #(lf)   #(lf)left JOIN wga.tbaviario aviario#(lf)#(tab)#(tab)ON aviario.empcodigo = t.empcodigo#(lf)#(tab)   and aviario.filcodigo = t.filcodigo#(lf)#(tab)   and aviario.avicodigo = t.avicodigo#(lf)#(tab)   and aviario.nuccodigo = t.nuccodigo#(lf)#(tab)   #(lf)#(tab)   #(lf)WHERE data.apddata = (date_trunc('month', data.apddata) + interval '1 month - 1 day')::date#(lf)  AND data.apddata BETWEEN '2025-01-01' AND '2025-12-31'#(lf)  AND t.lottipo <> 2#(lf)#(lf) order by t.empcodigo,t.filcodigo asc")
+				    Fonte = Odbc.Query("dsn=PostgreSQL35W", "SELECT#(lf)    t.empcodigo,#(lf)    t.filcodigo,#(lf)    case  #(lf)    #(tab)when t.empcodigo = 100 and t.filcodigo = 12 then '29_12'#(lf)    #(tab)else concat_ws('_',t.empcodigo, t.filcodigo)#(lf)#(tab)    #(lf)    end#(lf)      as id_empfil,#(lf)    aviario.avidescricao,#(lf)    lin.lindescricao,#(lf)    t.lotnumero,#(lf)    data.apddata,#(lf)    t.lottipo,#(lf)    lin.lintipo,#(lf)    ROUND((data.apddata - t.lotdatainicio) / 7.0)-1 AS semana,#(lf)#(lf)    (#(lf)        COALESCE((#(lf)            SELECT SUM(s.qtdfemea)#(lf)            FROM wga.tbsaldoavelote s#(lf)            WHERE s.empcodigo = t.empcodigo #(lf)              AND s.filcodigo = t.filcodigo #(lf)              AND s.lotnumero = t.lotnumero#(lf)              AND s.lcrdata <= data.apddata#(lf)        ), 0.01)#(lf)        -#(lf)        COALESCE((#(lf)            SELECT SUM(m.aplmortalidadefemea)#(lf)            FROM wga.tbavemorte m#(lf)            WHERE m.empcodigo = t.empcodigo#(lf)              AND m.filcodigo = t.filcodigo#(lf)              AND m.lotnumero = t.lotnumero#(lf)              AND m.apddata <= data.apddata#(lf)        ), 0)#(lf)    ) AS saldoacumulado_femea,#(lf)    #(lf)   /* (#(lf)        COALESCE((#(lf)            SELECT SUM(s.qtdmacho)#(lf)            FROM wga.tbsaldoavelote s#(lf)            WHERE s.empcodigo = t.empcodigo #(lf)              AND s.filcodigo = t.filcodigo #(lf)              AND s.lotnumero = t.lotnumero#(lf)              AND s.lcrdata <= data.apddata#(lf)        ), 0.01)#(lf)        -#(lf)        COALESCE((#(lf)            SELECT SUM(m.aplmortalidademacho)#(lf)            FROM wga.tbavemorte m#(lf)            WHERE m.empcodigo = t.empcodigo#(lf)              AND m.filcodigo = t.filcodigo#(lf)              AND m.lotnumero = t.lotnumero#(lf)              AND m.apddata <= data.apddata#(lf)        ), 0)#(lf)    ) AS saldoacumulado_macho,*/#(lf)    #(lf)    aviario.aviquantidade capacidade#(lf)    #(lf)FROM wga.tblote t #(lf)LEFT JOIN wga.tblinhagem lin #(lf)    ON lin.stacodigo = t.stacodigo #(lf)   AND lin.lincodigo = t.lincodigo#(lf)   #(lf)LEFT JOIN wga.tbgranja granja #(lf)    ON granja.empcodigo = t.empcodigo #(lf)   AND granja.filcodigo = t.filcodigo #(lf)   AND granja.itdcodigo = t.itdcodigo#(lf)   #(lf)LEFT JOIN wga.tbapontamentolotedata data #(lf)    ON data.empcodigo = t.empcodigo #(lf)   AND data.filcodigo = t.filcodigo #(lf)   AND data.lotnumero = t.lotnumero #(lf)   #(lf)left JOIN wga.tbaviario aviario#(lf)#(tab)#(tab)ON aviario.empcodigo = t.empcodigo#(lf)#(tab)   and aviario.filcodigo = t.filcodigo#(lf)#(tab)   and aviario.avicodigo = t.avicodigo#(lf)#(tab)   and aviario.nuccodigo = t.nuccodigo#(lf)#(tab)   #(lf)#(tab)   #(lf)WHERE data.apddata = (date_trunc('month', data.apddata) + interval '1 month - 1 day')::date#(lf)  AND data.apddata BETWEEN '2025-01-01' AND '2025-12-31'#(lf)  AND t.lottipo <> 2#(lf)  and ( t.empcodigo not in( 4 ) and t.filcodigo not in (1) )#(lf) order by t.empcodigo,t.filcodigo asc#(lf) ")
 				in
 				    Fonte
 

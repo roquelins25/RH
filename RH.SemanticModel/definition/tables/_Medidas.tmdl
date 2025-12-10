@@ -6,23 +6,31 @@ table _Medidas
 			// Soma Geral da tabela, Buscando somente Contabilizados e retirado contas impertinentes que nao existe na tabela Conexão
 			VAR vTABLE =       
 			       { "40010010030109",
-			        "40010010030006",
-			        "40010010120008",
-			        "50010060010008",
-			        "40010010120009",
-			        "50010060010022",
-			        "50010010020007",
-			        "50010010020212" }
+			         "40010010030006",
+			         "40010010120008",
+			         "50010060010008",
+			         "40010010120009",
+			         "50010060010022",
+			         "50010010020007",
+			         "50010010020212" }
 			
 			
 			VAR vVALOR = 
 			CALCULATE(
 			    SUM( usu_vbRH[Valor] ),
 			    usu_vbRH[Origem] = "Contabilizado",
-			    NOT( ISBLANK( Conexao[cod.conta] ) )
+			    NOT( ISBLANK( Conexao[cod.conta] ) ),
+			    Conexao[codlv1] <> 1006
 			)
+			VAR vTABLES = 
+			CALCULATE(
+			    SUM( usu_vbRH[Valor] ),
+			    usu_vbRH[Origem] = "Contabilizado",
+			    NOT( ISBLANK( Conexao[cod.conta] ) ),
+			    usu_vbRH[Cod. Conta Nv.5] IN vTABLE )
 			RETURN 
-			IF( vVALOR < 0 , 0 , vVALOR )
+			IF(
+			    vTABLES > 0 , vVALOR + vTABLES, vVALOR )
 			```
 		displayFolder: Valor Geral
 		lineageTag: 364863d5-4fd9-4439-a90b-5211802a143c
@@ -424,7 +432,8 @@ table _Medidas
 			// verifica via sistema o total de aves do produtivo
 			CALCULATE(
 			    SUM( 'Saldo Aves'[saldoacumulado_femea] ),
-			    LASTDATE( 'CALENDARIO DAX'[Date] )
+			    LASTDATE( 'CALENDARIO DAX'[Date] ),
+			    'Saldo Aves'[lintipo] <> 2
 			)
 		formatString: #,0
 		displayFolder: Valor Geral
@@ -526,28 +535,45 @@ table _Medidas
 
 		annotation PBI_FormatHint = {"isDecimal":true}
 
-	measure Medida =
+	measure Medida = ```
 			
-			VAR vUltimaData =
-			    LASTDATE ( 'CALENDARIO DAX'[Date] )
+			VAR vTABLE =       
+			       { "40010010030109",
+			         "40010010030006",
+			         "40010010120008",
+			         "50010060010008",
+			         "40010010120009",
+			         "50010060010022",
+			         "50010010020007",
+			         "50010010020212" }
 			
-			VAR vPrimeiraData =
-			    DATE (
-			        YEAR ( EDATE ( vUltimaData, -3 ) ),
-			        MONTH ( EDATE ( vUltimaData, -3 ) ),
-			        1
-			    )
 			
-			RETURN
-			    vPrimeiraData
-		formatString: General Date
+			VAR vVALOR = 
+			CALCULATE(
+			    SUM( usu_vbRH[Valor] ),
+			    usu_vbRH[Origem] = "Contabilizado",
+			    NOT( ISBLANK( Conexao[cod.conta] ) ),
+			    Conexao[codlv1] <> 1006
+			)
+			VAR vTABLES = 
+			CALCULATE(
+			    SUM( usu_vbRH[Valor] ),
+			    usu_vbRH[Origem] = "Contabilizado",
+			    NOT( ISBLANK( Conexao[cod.conta] ) ),
+			    usu_vbRH[Cod. Conta Nv.5] IN vTABLE )
+			RETURN 
+			IF(
+			    vTABLES > 0 , vVALOR + vTABLES, vVALOR )
+			```
 		lineageTag: 329d9652-0a46-49af-9638-85be1be7d3df
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Filtro Grafic' =
 			
 			// Subtitulo dos Graficos e Tabelas
 			IF(
-			    HASONEFILTER( USU_VBFilial[Fantasia_Empresa] ) = FALSE(), "Todas Filiais",
+			    HASONEFILTER( USU_VBFilial[Personalizar] ) = FALSE(), "Todas Filiais",
 			CONCATENATEX( USU_VBFilial, USU_VBFilial[ID_Emp_Fil], " | " )
 			)
 		displayFolder: *Outros

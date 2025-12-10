@@ -317,7 +317,7 @@
             "showExpandCollapseButtons": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },

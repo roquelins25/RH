@@ -5,7 +5,7 @@ table USU_VBFilial
 		dataType: int64
 		formatString: 0
 		lineageTag: 9655fb32-b1d5-4aee-b646-d7e71cc3b22c
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Empresa
 
 		annotation SummarizationSetBy = Automatic
@@ -30,7 +30,7 @@ table USU_VBFilial
 		dataType: int64
 		formatString: 0
 		lineageTag: 9727a8a1-a209-452f-b4aa-78c61af1de6a
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Filial
 
 		annotation SummarizationSetBy = Automatic
@@ -71,7 +71,7 @@ table USU_VBFilial
 		dataType: int64
 		formatString: 0
 		lineageTag: fc600d48-67d7-467b-b725-039471dd5b96
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: cepfil
 
 		annotation SummarizationSetBy = Automatic
@@ -119,7 +119,7 @@ table USU_VBFilial
 	column usu_longitude
 		dataType: double
 		lineageTag: ff467936-5d3e-4655-9b48-1201548411a2
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: usu_longitude
 
 		annotation SummarizationSetBy = Automatic
@@ -129,7 +129,7 @@ table USU_VBFilial
 	column usu_latitude
 		dataType: double
 		lineageTag: f079914b-9c4e-4e83-851c-0f919c1d4705
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: usu_latitude
 
 		annotation SummarizationSetBy = Automatic
@@ -140,7 +140,7 @@ table USU_VBFilial
 		dataType: int64
 		formatString: 0
 		lineageTag: 977927c0-a909-4781-8c3e-432bf85ef52f
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: Cod_Classific
 
 		annotation SummarizationSetBy = Automatic
@@ -161,14 +161,23 @@ table USU_VBFilial
 
 		annotation SummarizationSetBy = Automatic
 
+	column Personalizar
+		dataType: string
+		lineageTag: 758f57df-f502-4a50-b016-2c3c64aa5e88
+		summarizeBy: none
+		sourceColumn: Personalizar
+
+		annotation SummarizationSetBy = Automatic
+
 	partition USU_VBFilial = m
 		mode: import
 		queryGroup: Dimensões
 		source =
 				let
-				    Fonte = Sql.Database("192.168.5.13", "sapiens", [Query="select * from usu_vbfilial", CommandTimeout=#duration(0, 2, 0, 0)])
+				    Fonte = Sql.Database("192.168.5.13", "sapiens", [Query="select * from usu_vbfilial", CommandTimeout=#duration(0, 2, 0, 0)]),
+				    #"Coluna Condicional Adicionada" = Table.AddColumn(Fonte, "Personalizar", each if [ID_Emp_Fil] = "29_12" then "Maciambu" else if [ID_Emp_Fil] = "29_24" then "Maciambu" else if [ID_Emp_Fil] = "100_12" then "Global Hatch Avicultura LTDA" else if [ID_Emp_Fil] = "1_12" then "Global Hatch Avicultura LTDA" else if [ID_Emp_Fil] = "19_1" then "Granja BL ES" else if [ID_Emp_Fil] = "19_2" then "Granja BL ES" else if [ID_Emp_Fil] = "100_31" then "Asa Industria" else [Fantasia_Empresa])
 				in
-				    Fonte
+				    #"Coluna Condicional Adicionada"
 
 	annotation PBI_NavigationStepName = Navegação
 

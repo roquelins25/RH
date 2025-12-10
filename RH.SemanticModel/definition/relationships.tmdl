@@ -15,10 +15,6 @@ relationship 40da2065-4a0c-8dad-fc0d-7907edecd682
 	fromColumn: USU_Vbrhcolab.ID_EmpFil
 	toColumn: usu_vbcnvfil.EmpRH
 
-relationship 4d1e2df8-d44d-ec48-1db1-ef0d38b5903c
-	fromColumn: 'Saldo Aves'.empfil
-	toColumn: usu_vbcnvfil.EmpOri
-
 relationship 7049cbb3-0814-c678-5db5-59d14d8659f2
 	fromColumn: Orçado.empresa
 	toColumn: usu_vbcnvfil.EmpOri
@@ -49,4 +45,8 @@ relationship 2299700e-5cc6-faf3-8d95-e74fd0d1e424
 	toCardinality: many
 	fromColumn: Orçado.Atributo
 	toColumn: 'CALENDARIO DAX'.AnoMesOrdem
+
+relationship AutoDetected_c53700ab-9cdf-4074-a749-602355f56b85
+	fromColumn: 'Saldo Aves'.id_empfil
+	toColumn: USU_VBFilial.ID_Emp_Fil
 

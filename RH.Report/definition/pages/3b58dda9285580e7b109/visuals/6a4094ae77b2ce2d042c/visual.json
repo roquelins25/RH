@@ -22,12 +22,27 @@
                       "Entity": "USU_VBFilial"
                     }
                   },
-                  "Property": "Fantasia_Empresa"
+                  "Property": "Personalizar"
                 }
               },
-              "queryRef": "USU_VBFilial.Fantasia_Empresa",
-              "nativeQueryRef": "Fantasia_Empresa",
+              "queryRef": "USU_VBFilial.Personalizar",
+              "nativeQueryRef": "Personalizar",
               "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "ID_Emp_Fil"
+                }
+              },
+              "queryRef": "USU_VBFilial.ID_Emp_Fil",
+              "nativeQueryRef": "ID_Emp_Fil",
+              "active": false
             },
             {
               "field": {
@@ -73,7 +88,7 @@
         "levels": [
           {
             "queryRefs": [
-              "USU_VBFilial.Fantasia_Empresa"
+              "USU_VBFilial.Personalizar"
             ],
             "isCollapsed": true,
             "identityKeys": [
@@ -84,7 +99,7 @@
                       "Entity": "USU_VBFilial"
                     }
                   },
-                  "Property": "Fantasia_Empresa"
+                  "Property": "Personalizar"
                 }
               }
             ],
@@ -96,6 +111,12 @@
             ],
             "isCollapsed": true,
             "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "USU_VBFilial.ID_Emp_Fil"
+            ],
+            "isCollapsed": true
           }
         ],
         "root": {}
@@ -109,6 +130,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Basic'"
+                }
+              }
+            },
+            "isInvertedSelectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -144,7 +172,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "59e72666d74ccdf946fd",
+        "name": "1c3ef008fe5356f1589e",
         "field": {
           "Column": {
             "Expression": {
@@ -152,159 +180,10 @@
                 "Entity": "USU_VBFilial"
               }
             },
-            "Property": "Fantasia_Empresa"
+            "Property": "ID_Emp_Fil"
           }
         },
         "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "u",
-              "Entity": "USU_VBFilial",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "Not": {
-                  "Expression": {
-                    "In": {
-                      "Expressions": [
-                        {
-                          "Column": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "u"
-                              }
-                            },
-                            "Property": "Fantasia_Empresa"
-                          }
-                        }
-                      ],
-                      "Values": [
-                        [
-                          {
-                            "Literal": {
-                              "Value": "null"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Emp 30'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Emp 31'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Emp 32'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Fazendas'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'FERTIFAR'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'GF PART.'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'GGK Part.'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Global Hatch Avicultura LTDA'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Gr. Faria'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Iana'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Nasc. Part'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Omega part'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'Prod.Rural'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'R&F ADMINISTRADORA'"
-                            }
-                          }
-                        ],
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'ZPO S.A'"
-                            }
-                          }
-                        ]
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          ]
-        },
-        "howCreated": "User",
         "objects": {
           "general": [
             {
@@ -322,7 +201,7 @@
         }
       },
       {
-        "name": "1c3ef008fe5356f1589e",
+        "name": "c2dfb7418980607c31d1",
         "field": {
           "Column": {
             "Expression": {
@@ -330,7 +209,7 @@
                 "Entity": "USU_VBFilial"
               }
             },
-            "Property": "ID_Emp_Fil"
+            "Property": "Personalizar"
           }
         },
         "type": "Categorical",
@@ -346,47 +225,119 @@
           "Where": [
             {
               "Condition": {
-                "Not": {
-                  "Expression": {
-                    "In": {
-                      "Expressions": [
-                        {
-                          "Column": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "u"
-                              }
-                            },
-                            "Property": "ID_Emp_Fil"
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "u"
                           }
+                        },
+                        "Property": "Personalizar"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Alexaves'"
                         }
-                      ],
-                      "Values": [
-                        [
-                          {
-                            "Literal": {
-                              "Value": "'100_12'"
-                            }
-                          }
-                        ]
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          ]
-        },
-        "objects": {
-          "general": [
-            {
-              "properties": {
-                "isInvertedSelectionMode": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "true"
-                    }
-                  }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'ASA EGG MG'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Asa Industria'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Avimor'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Granja BL ES'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Granja BL GO'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Iana MG'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Iana TO'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Katayama'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Maciambu'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Marutani'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Stragliott'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Tamago'"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Vitagema'"
+                        }
+                      }
+                    ]
+                  ]
                 }
               }
             }

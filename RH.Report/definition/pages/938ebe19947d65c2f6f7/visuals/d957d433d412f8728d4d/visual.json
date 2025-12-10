@@ -98,7 +98,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'out-25'"
+                                "Value": "'nov-25'"
                               }
                             }
                           ]
@@ -107,6 +107,19 @@
                     }
                   }
                 ]
+              }
+            }
+          }
+        }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "selectAllCheckboxEnabled": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
               }
             }
           }
