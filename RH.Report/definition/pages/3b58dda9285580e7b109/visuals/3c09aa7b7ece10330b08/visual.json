@@ -4,9 +4,10 @@
   "position": {
     "x": 212.45901639344262,
     "y": 630.632318501171,
-    "z": 3000,
+    "z": 4000,
     "height": 90.210772833723652,
-    "width": 636.53395784543329
+    "width": 636.53395784543329,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -106,20 +107,6 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "39e7bf20aa906524d555",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "USU_VBFilial"
-              }
-            },
-            "Property": "Fantasia_Empresa"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
         "name": "106c98b334099dcc3086",
         "field": {
           "Column": {
@@ -147,20 +134,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "376dacb16336e16ab489",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "Total Funcionarios"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

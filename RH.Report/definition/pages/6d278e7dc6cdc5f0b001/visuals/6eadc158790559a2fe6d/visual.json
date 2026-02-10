@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "6eadc158790559a2fe6d",
+  "position": {
+    "x": 344.920744314266,
+    "y": 0,
+    "z": 1,
+    "height": 318.45623707787735,
+    "width": 363.44589937973814
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "Personalizar"
+                }
+              },
+              "queryRef": "USU_VBFilial.Personalizar",
+              "nativeQueryRef": "Personalizar",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "ID_Emp_Fil"
+                }
+              },
+              "queryRef": "USU_VBFilial.ID_Emp_Fil",
+              "nativeQueryRef": "ID_Emp_Fil",
+              "active": false
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Medida"
+                }
+              },
+              "queryRef": "_Medidas.Medida",
+              "nativeQueryRef": "Medida"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
   "name": "6a4094ae77b2ce2d042c",
   "position": {
     "x": 0,
     "y": 376.8618266978923,
-    "z": 1000,
+    "z": 2000,
     "height": 343.1381733021077,
-    "width": 177.89227166276348
+    "width": 177.89227166276348,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "slicer",
@@ -42,7 +43,7 @@
               },
               "queryRef": "USU_VBFilial.ID_Emp_Fil",
               "nativeQueryRef": "ID_Emp_Fil",
-              "active": false
+              "active": true
             },
             {
               "field": {
@@ -57,7 +58,7 @@
               },
               "queryRef": "USU_VBFilial.ID_Emp_Fil",
               "nativeQueryRef": "ID_Emp_Fil",
-              "active": false
+              "active": true
             }
           ]
         }
@@ -119,7 +120,20 @@
             "isCollapsed": true
           }
         ],
-        "root": {}
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Gr. Faria'"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
       }
     ],
     "objects": {
@@ -194,150 +208,6 @@
                       "Value": "true"
                     }
                   }
-                }
-              }
-            }
-          ]
-        }
-      },
-      {
-        "name": "c2dfb7418980607c31d1",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "USU_VBFilial"
-              }
-            },
-            "Property": "Personalizar"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "u",
-              "Entity": "USU_VBFilial",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "u"
-                          }
-                        },
-                        "Property": "Personalizar"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Alexaves'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'ASA EGG MG'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Asa Industria'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Avimor'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Granja BL ES'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Granja BL GO'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Iana MG'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Iana TO'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Katayama'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Maciambu'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Marutani'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Stragliott'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Tamago'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Vitagema'"
-                        }
-                      }
-                    ]
-                  ]
                 }
               }
             }

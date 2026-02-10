@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "796b62c83ab0b1e33deb",
+  "position": {
+    "x": 802.75671950379046,
+    "y": 519.58649207443148,
+    "z": 4002,
+    "height": 200.24810475534116,
+    "width": 477.24328049620954
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "autoSelectVisualType": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_VBFilial"
+                    }
+                  },
+                  "Property": "Nome_Filial"
+                }
+              },
+              "queryRef": "USU_VBFilial.Nome_Filial",
+              "nativeQueryRef": "Nome_Filial"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "USU_VBFilial"
+                  }
+                },
+                "Property": "Nome_Filial"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

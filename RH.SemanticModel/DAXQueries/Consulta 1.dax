@@ -1,12 +1,9 @@
 EVALUATE
-VAR vUltimaData = DATE(2025,11,31)
-VAR vPrimeiraData =  EDATE( vUltimaData, - 3 ) + 1
-VAR vTabelaFiltro = FILTER( 'CALENDARIO DAX', 'CALENDARIO DAX'[Date] >= vPrimeiraData && 'CALENDARIO DAX'[Date] <= vUltimaData )
-VAR vTESTE =
-    SUMMARIZE(
-        'CALENDARIO DAX',
-        'CALENDARIO DAX'[Date],
-        'CALENDARIO DAX'[Ano-Mes],
-        "@Total", [Headcount] )
-RETURN
-vTESTE
+FILTER(
+SUMMARIZECOLUMNS(
+    USU_VBFilial[Fantasia_Empresa],
+    USU_VBFilial[Sigla_FIlial],
+    USU_Vbrhcolab[nomfun],
+    USU_Vbrhcolab[titcar],
+    USU_Vbrhcolab[sitafa]),
+    USU_Vbrhcolab[sitafa] <> 7 )

@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
   "name": "67d433459779bf31a3d3",
   "position": {
-    "x": 240,
-    "y": 172.5,
-    "z": 0,
-    "height": 458.33333333333337,
-    "width": 1040,
-    "tabOrder": 1
+    "x": 220.29850746268656,
+    "y": 165.67164179104478,
+    "z": 1000,
+    "height": 457.61194029850748,
+    "width": 582.08955223880594
   },
   "visual": {
     "visualType": "pivotTable",
@@ -111,20 +110,6 @@
               },
               "queryRef": "_Medidas.Valor Geral ANO",
               "nativeQueryRef": "Valor Geral ANO"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Medida"
-                }
-              },
-              "queryRef": "_Medidas.Medida",
-              "nativeQueryRef": "Medida"
             }
           ]
         }
@@ -209,7 +194,59 @@
                   }
                 }
               ],
-              "isToggled": true
+              "isToggled": true,
+              "children": [
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'Salarios'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                },
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'Diarias'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                },
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'Beneficios'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                },
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'Uniformes e Epis'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                },
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'Horas Extras'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                }
+              ]
             },
             {
               "identityValues": [
@@ -261,7 +298,18 @@
                   }
                 }
               ],
-              "isToggled": true
+              "children": [
+                {
+                  "identityValues": [
+                    {
+                      "Literal": {
+                        "Value": "'PROCESSOS TRABALHISTA'"
+                      }
+                    }
+                  ],
+                  "isToggled": true
+                }
+              ]
             }
           ]
         }

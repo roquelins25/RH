@@ -177,16 +177,6 @@
               "identityValues": [
                 {
                   "Literal": {
-                    "Value": "'PROVENTOS'"
-                  }
-                }
-              ],
-              "isToggled": true
-            },
-            {
-              "identityValues": [
-                {
-                  "Literal": {
                     "Value": "'ENCARGOS'"
                   }
                 }
@@ -198,6 +188,16 @@
                 {
                   "Literal": {
                     "Value": "'PROVISÕES'"
+                  }
+                }
+              ],
+              "isToggled": true
+            },
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'PROVENTOS'"
                   }
                 }
               ],
@@ -301,7 +301,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "267.9423313263803D"
+                  "Value": "217.23406302936274D"
                 }
               }
             }
@@ -332,6 +332,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Left'"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -566,7 +573,7 @@
         }
       },
       {
-        "name": "6779be724c38e3036485",
+        "name": "b51bdbc81563f191b238",
         "field": {
           "Column": {
             "Expression": {
@@ -580,7 +587,7 @@
         "type": "Categorical"
       },
       {
-        "name": "9c5f79ac33a015906328",
+        "name": "7fa8e55520ee2503a56d",
         "field": {
           "Column": {
             "Expression": {
@@ -594,7 +601,7 @@
         "type": "Categorical"
       },
       {
-        "name": "44a2c9e531a80a2c901c",
+        "name": "a4094604ec9a222966f7",
         "field": {
           "Column": {
             "Expression": {
@@ -608,7 +615,7 @@
         "type": "Categorical"
       },
       {
-        "name": "0485046c20709234a551",
+        "name": "2af1646d6ed809f2795b",
         "field": {
           "Measure": {
             "Expression": {

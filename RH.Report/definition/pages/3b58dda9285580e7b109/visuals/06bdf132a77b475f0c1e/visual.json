@@ -6,7 +6,8 @@
     "y": 0,
     "z": 0,
     "height": 360,
-    "width": 178.20895522388059
+    "width": 178.20895522388059,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "slicer",
@@ -80,7 +81,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'out-25'"
+                                "Value": "'dez-25'"
                               }
                             }
                           ]
@@ -96,23 +97,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "e4320679d032390a4b64",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CALENDARIO DAX"
-              }
-            },
-            "Property": "Ano-Mes"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }
