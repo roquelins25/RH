@@ -1,0 +1,118 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "81bef928c83ba8ef1761",
+  "position": {
+    "x": 342.67716535433073,
+    "y": 512,
+    "z": 3001,
+    "height": 207.62204724409449,
+    "width": 937.32283464566933,
+    "tabOrder": 3001
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_Vbrhcolab"
+                    }
+                  },
+                  "Property": "numcad+name"
+                }
+              },
+              "queryRef": "USU_Vbrhcolab.numcad+name",
+              "nativeQueryRef": "numcad+name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_Vbrhcolab"
+                    }
+                  },
+                  "Property": "datadm"
+                }
+              },
+              "queryRef": "USU_Vbrhcolab.datadm",
+              "nativeQueryRef": "datadm"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_Vbrhcolab"
+                    }
+                  },
+                  "Property": "dessit"
+                }
+              },
+              "queryRef": "USU_Vbrhcolab.dessit",
+              "nativeQueryRef": "dessit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_Vbrhcolab"
+                    }
+                  },
+                  "Property": "datafa"
+                }
+              },
+              "queryRef": "USU_Vbrhcolab.datafa",
+              "nativeQueryRef": "datafa"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USU_Vbrhcolab"
+                    }
+                  },
+                  "Property": "ID_numcad"
+                }
+              },
+              "queryRef": "USU_Vbrhcolab.ID_numcad",
+              "nativeQueryRef": "ID_numcad"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "USU_Vbrhcolab"
+                  }
+                },
+                "Property": "numcad+name"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -7,7 +7,7 @@
     "z": 2000,
     "height": 343.1381733021077,
     "width": 177.89227166276348,
-    "tabOrder": 3000
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "slicer",
@@ -126,7 +126,17 @@
               "identityValues": [
                 {
                   "Literal": {
-                    "Value": "'Gr. Faria'"
+                    "Value": "'Iana MG'"
+                  }
+                }
+              ],
+              "isToggled": true
+            },
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Maciambu'"
                   }
                 }
               ],

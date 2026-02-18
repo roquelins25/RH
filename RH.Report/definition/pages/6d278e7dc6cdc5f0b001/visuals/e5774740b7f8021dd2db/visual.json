@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
-  "name": "4cfa91a150a39eee2d65",
+  "name": "e5774740b7f8021dd2db",
   "position": {
-    "x": 728.43091334894609,
-    "y": 18.548009367681498,
-    "z": 2,
-    "height": 451.05386416861825,
-    "width": 138.26697892271662
+    "x": 0,
+    "y": 0,
+    "z": 1000,
+    "height": 121.95275590551181,
+    "width": 300.34645669291336
   },
   "visual": {
     "visualType": "slicer",
@@ -19,35 +19,18 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "CALENDARIO DAX"
+                      "Entity": "USU_Vbrhcolab"
                     }
                   },
-                  "Property": "Ano-Mes"
+                  "Property": "dessit"
                 }
               },
-              "queryRef": "CALENDARIO DAX.Ano-Mes",
-              "nativeQueryRef": "Ano-Mes",
+              "queryRef": "USU_Vbrhcolab.dessit",
+              "nativeQueryRef": "dessit",
               "active": true
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "CALENDARIO DAX"
-                  }
-                },
-                "Property": "Ano-Mes"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ]
       }
     },
     "objects": {
@@ -72,8 +55,8 @@
                 "Version": 2,
                 "From": [
                   {
-                    "Name": "c",
-                    "Entity": "CALENDARIO DAX",
+                    "Name": "u",
+                    "Entity": "USU_Vbrhcolab",
                     "Type": 0
                   }
                 ],
@@ -86,10 +69,10 @@
                             "Column": {
                               "Expression": {
                                 "SourceRef": {
-                                  "Source": "c"
+                                  "Source": "u"
                                 }
                               },
-                              "Property": "Ano-Mes"
+                              "Property": "dessit"
                             }
                           }
                         ],
@@ -97,7 +80,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'jan-26'"
+                                "Value": "'Trabalhando'"
                               }
                             }
                           ]
@@ -113,5 +96,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "23c267995afd6bede607",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "USU_Vbrhcolab"
+              }
+            },
+            "Property": "dessit"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

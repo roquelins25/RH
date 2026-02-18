@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
   "name": "bf5bd8d2522554274006",
   "position": {
     "x": 0,
-    "y": 155.19226828768524,
+    "y": 157.19236382997823,
     "z": 0,
-    "height": 479.09090909090907,
-    "width": 940.90909090909088,
-    "tabOrder": 1000
+    "height": 477.24328049620954,
+    "width": 941.25430737422471
   },
   "visual": {
     "visualType": "pivotTable",
@@ -571,62 +570,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "b51bdbc81563f191b238",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "xCalendarioTable"
-              }
-            },
-            "Property": "Periodo"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "7fa8e55520ee2503a56d",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Conexao"
-              }
-            },
-            "Property": "Tipo"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "a4094604ec9a222966f7",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "usu_vbRH"
-              }
-            },
-            "Property": "Descr. Conta Nv.5"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "2af1646d6ed809f2795b",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Medidas"
-              }
-            },
-            "Property": "DRECORRETO"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

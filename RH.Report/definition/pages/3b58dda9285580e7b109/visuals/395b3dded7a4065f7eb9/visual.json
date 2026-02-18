@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "395b3dded7a4065f7eb9",
+  "position": {
+    "x": 597.751756440281,
+    "y": 569.08665105386422,
+    "z": 6001,
+    "height": 150.91334894613584,
+    "width": 150.0702576112412
+  },
+  "visual": {
+    "visualType": "card",
+    "autoSelectVisualType": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Orçado Quadro"
+                }
+              },
+              "queryRef": "_Medidas.Orçado Quadro",
+              "nativeQueryRef": "Orçado Quadro"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

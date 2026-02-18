@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
   "name": "06c3177442b1d01634d0",
   "position": {
-    "x": 313.96694214876032,
-    "y": 66.28850488354621,
+    "x": 320.02599029828519,
+    "y": 68.80771881461061,
     "z": 0,
-    "height": 634.28317737859425,
-    "width": 940.90909090909088,
-    "tabOrder": 11000
+    "height": 634.4356443261878,
+    "width": 941.25430737422471,
+    "tabOrder": 10000
   },
   "visualGroup": {
     "displayName": "Empresa",

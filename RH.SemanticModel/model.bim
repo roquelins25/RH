@@ -12,7 +12,7 @@
       },
       {
         "name": "PBI_QueryOrder",
-        "value": "[\"Orçado\",\"usu_vbRH\",\"USU_Vbrhcolab\",\"_Medidas\",\"M_26\",\"Conexao\",\"usu_vbcnvfil\",\"USU_VBFilial\",\"Saldo Aves\"]"
+        "value": "[\"TB_Orcado\",\"M_26\",\"usu_vbRH\",\"USU_Vbrhcolab\",\"_Medidas\",\"Conexao\",\"usu_vbcnvfil\",\"USU_VBFilial\",\"Saldo Aves\",\"TB_Concessao\",\"TB_OrcadoQuadro\"]"
       }
     ],
     "culture": "pt-BR",
@@ -1813,7 +1813,7 @@
                 "Definition": {
                   "Binding": {
                     "ConceptualEntity": "_Medidas",
-                    "ConceptualProperty": "Medida"
+                    "ConceptualProperty": "DRECORRETO_teste"
                   }
                 },
                 "SemanticType": "Time",
@@ -2515,7 +2515,7 @@
               "orçado": {
                 "Definition": {
                   "Binding": {
-                    "ConceptualEntity": "Orçado"
+                    "ConceptualEntity": "TB_Orcado"
                   }
                 },
                 "State": "Generated",
@@ -2530,7 +2530,7 @@
               "orçado.atributo": {
                 "Definition": {
                   "Binding": {
-                    "ConceptualEntity": "Orçado",
+                    "ConceptualEntity": "TB_Orcado",
                     "ConceptualProperty": "Atributo"
                   }
                 },
@@ -2549,7 +2549,7 @@
               "orçado.codlv_5": {
                 "Definition": {
                   "Binding": {
-                    "ConceptualEntity": "Orçado",
+                    "ConceptualEntity": "TB_Orcado",
                     "ConceptualProperty": "codlv5"
                   }
                 },
@@ -2575,7 +2575,7 @@
               "orçado.desc": {
                 "Definition": {
                   "Binding": {
-                    "ConceptualEntity": "Orçado",
+                    "ConceptualEntity": "TB_Orcado",
                     "ConceptualProperty": "Desc"
                   }
                 },
@@ -2601,7 +2601,7 @@
               "orçado.empresa": {
                 "Definition": {
                   "Binding": {
-                    "ConceptualEntity": "Orçado",
+                    "ConceptualEntity": "TB_Orcado",
                     "ConceptualProperty": "empresa"
                   }
                 },
@@ -2620,7 +2620,7 @@
               "orçado.valor": {
                 "Definition": {
                   "Binding": {
-                    "ConceptualEntity": "Orçado",
+                    "ConceptualEntity": "TB_Orcado",
                     "ConceptualProperty": "Valor"
                   }
                 },
@@ -7673,7 +7673,7 @@
               },
               "orçado_has_calendario_dax": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7706,7 +7706,7 @@
               },
               "orçado_has_conexao": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7759,7 +7759,7 @@
               },
               "orçado_has_desc": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7792,7 +7792,7 @@
               },
               "orçado_has_entity__medida_diff_ANO": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7825,7 +7825,7 @@
               },
               "orçado_has_entity__medida_diff_orçado_vs_real": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7858,7 +7858,7 @@
               },
               "orçado_has_entity__medida_drecorreto": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7891,7 +7891,7 @@
               },
               "orçado_has_entity__medida_total_orçado": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7924,7 +7924,7 @@
               },
               "orçado_has_entity__medida_total_orçado_ANO": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -7957,7 +7957,7 @@
               },
               "orçado_has_usu_vbcnvfil": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -8003,7 +8003,7 @@
               },
               "orçado_has_valor": {
                 "Binding": {
-                  "ConceptualEntity": "Orçado"
+                  "ConceptualEntity": "TB_Orcado"
                 },
                 "Phrasings": [
                   {
@@ -10706,7 +10706,8 @@
           "    #\"Erros Removidos\""
         ],
         "kind": "m",
-        "lineageTag": "26194419-c90b-474f-af85-6b8484678f7f"
+        "lineageTag": "26194419-c90b-474f-af85-6b8484678f7f",
+        "queryGroup": "Orçados"
       }
     ],
     "functions": [
@@ -10750,6 +10751,15 @@
           }
         ],
         "folder": "Fatos"
+      },
+      {
+        "annotations": [
+          {
+            "name": "PBI_QueryGroupOrder",
+            "value": "2"
+          }
+        ],
+        "folder": "Orçados"
       }
     ],
     "relationships": [
@@ -10785,14 +10795,14 @@
       {
         "name": "7049cbb3-0814-c678-5db5-59d14d8659f2",
         "fromColumn": "empresa",
-        "fromTable": "Orçado",
+        "fromTable": "TB_Orcado",
         "toColumn": "EmpOri",
         "toTable": "usu_vbcnvfil"
       },
       {
         "name": "325357f2-5f36-34c4-f829-170a77cd7da2",
         "fromColumn": "codlv5",
-        "fromTable": "Orçado",
+        "fromTable": "TB_Orcado",
         "toColumn": "cod.conta",
         "toTable": "Conexao"
       },
@@ -10829,7 +10839,7 @@
       {
         "name": "2299700e-5cc6-faf3-8d95-e74fd0d1e424",
         "fromColumn": "Atributo",
-        "fromTable": "Orçado",
+        "fromTable": "TB_Orcado",
         "toCardinality": "many",
         "toColumn": "AnoMesOrdem",
         "toTable": "CALENDARIO DAX"
@@ -10840,6 +10850,35 @@
         "fromTable": "Saldo Aves",
         "toColumn": "ID_Emp_Fil",
         "toTable": "USU_VBFilial"
+      },
+      {
+        "name": "AutoDetected_b4aa3264-cb74-43ad-88bc-faca0099d596",
+        "fromColumn": "ID_numcad",
+        "fromTable": "TB_Concessao",
+        "toColumn": "ID_numcad",
+        "toTable": "USU_Vbrhcolab"
+      },
+      {
+        "name": "a8b9bb99-08e3-ce83-746c-b45fb69b489e",
+        "fromColumn": "ID_CODEMP",
+        "fromTable": "TB_OrcadoQuadro",
+        "toColumn": "EmpOri",
+        "toTable": "usu_vbcnvfil"
+      },
+      {
+        "name": "e1d53aff-d3df-57a1-f456-f18050f9c69a",
+        "fromColumn": "MÊS/ANO",
+        "fromTable": "TB_OrcadoQuadro",
+        "toCardinality": "many",
+        "toColumn": "AnoMesOrdem",
+        "toTable": "CALENDARIO DAX"
+      },
+      {
+        "name": "AutoDetected_4b633126-50cf-4457-9fec-81aa003ed9ad",
+        "fromColumn": "CodConta",
+        "fromTable": "TB_OrcadoQuadro",
+        "toColumn": "cod.conta",
+        "toTable": "Conexao"
       }
     ],
     "sourceQueryCulture": "pt-BR",
@@ -11779,12 +11818,12 @@
               "IF(",
               "    ISINSCOPE( usu_vbRH[Descr. Conta Nv.5] ), BLANK() ,",
               "    CALCULATE(",
-              "        [Total Orçado],",
+              "        [Total Orçado] + [Orçado Quadro],",
               "        vUltimaData",
               "    )",
               ")",
               "VAR vDiffMes = ",
-              "[Valor Geral] - vMesesOrcado",
+              "IF( SELECTEDVALUE( Conexao[codlv1] ) = 1011, BLANK() , [Valor Geral] - vMesesOrcado)",
               "------------------------------ ANO --------------------",
               "VAR vGeralAno=",
               "    CALCULATE(",
@@ -11946,9 +11985,9 @@
               "VAR vDRE = ",
               "    SWITCH(",
               "        SELECTEDVALUE(Conexao[SubT]),",
-              "        \"A\", SUM( 'Orçado'[Valor] ),",
+              "        \"A\", SUM( 'TB_Orcado'[Valor] ) + [Orçado Quadro],",
               "        \"ST\", CALCULATE(",
-              "                SUM( 'Orçado'[Valor] ),",
+              "                SUM( 'TB_Orcado'[Valor] ) + [Orçado Quadro],",
               "                FILTER(",
               "                    ALL(Conexao), ",
               "                    Conexao[codlv1] <= MAX(Conexao[codlv1])",
@@ -12028,7 +12067,7 @@
               "IF(",
               "    ISINSCOPE( 'CALENDARIO DAX'[Nome do Mês] ) = FALSE(), ",
               "    CALCULATE(",
-              "        [Total Orçado],",
+              "        [Total Orçado] + [Orçado Quadro],",
               "        ALL( 'CALENDARIO DAX'[Ano-Mes] ),",
               "        VALUES( 'CALENDARIO DAX'[Ano] )",
               "    ),",
@@ -12054,42 +12093,62 @@
             "lineageTag": "f5e706aa-c577-4447-a7fe-5d348d7291e9"
           },
           {
-            "name": "Medida",
-            "annotations": [
-              {
-                "name": "PBI_FormatHint",
-                "value": "{\"isGeneralNumber\":true}"
-              }
-            ],
+            "name": "DRECORRETO_teste",
             "expression": [
               "",
-              "// Soma Geral da tabela, Buscando somente Contabilizados e retirado contas impertinentes que nao existe na tabela Conexão",
-              "VAR vTABLE =       ",
-              "       { \"40010010030109\",",
-              "         \"40010010030006\",",
-              "         \"40010010120008\",",
-              "         \"50010060010008\",",
-              "         \"40010010120009\",",
-              "         \"50010060010022\",",
-              "         \"50010010020007\",",
-              "         \"50010010020212\" }",
+              "VAR vUltimaData =",
+              "    LASTDATE ( 'CALENDARIO DAX'[Date] )",
               "",
+              "VAR vPrimeiraData =",
+              "    DATE (",
+              "        YEAR ( EDATE ( vUltimaData, -2 ) ),",
+              "        MONTH ( EDATE ( vUltimaData, -2 ) ),",
+              "        1",
+              "    )",
               "",
-              "VAR vVALOR = ",
-              "CALCULATE(",
-              "    SUM( usu_vbRH[Valor] ),",
-              "    usu_vbRH[Origem] = \"Contabilizado\",",
-              "    NOT( ISBLANK( Conexao[cod.conta] ) )",
+              "VAR vMeses=",
+              "    CALCULATE(",
+              "        [Valor Geral ANO],",
+              "        DATESBETWEEN( 'CALENDARIO DAX'[Date], vPrimeiraData, vUltimaData ),",
+              "        TREATAS( VALUES( xCalendarioTable[CALENDARIO DAX_Ano-Mes] ), 'CALENDARIO DAX'[Ano-Mes] )",
+              "    )",
+              "VAR vMesesOrcado =",
+              "IF(",
+              "    ISINSCOPE( usu_vbRH[Descr. Conta Nv.5] ), BLANK() ,",
+              "    CALCULATE(",
+              "        [Total Orçado] + [Orçado Quadro],",
+              "        vUltimaData",
+              "    )",
               ")",
-              "VAR vTABLES = ",
-              "CALCULATE(",
-              "    SUM( usu_vbRH[Valor] ),",
-              "    usu_vbRH[Origem] = \"Contabilizado\",",
-              "    NOT( ISBLANK( Conexao[cod.conta] ) ),",
-              "    usu_vbRH[Cod. Conta Nv.5] IN vTABLE )",
-              "RETURN ",
-              "vVALOR"
+              "VAR vDiffMes = ",
+              "IF( SELECTEDVALUE( Conexao[codlv1] ) = 1011, BLANK() , [Valor Geral] - vMesesOrcado)",
+              "------------------------------ ANO --------------------",
+              "VAR vGeralAno=",
+              "    CALCULATE(",
+              "        [Valor Geral ANO],",
+              "        TREATAS( VALUES(  xCalendarioTable[CALENDARIO DAX_Ano-Mes] ), 'CALENDARIO DAX'[AnoTEXT] ),",
+              "        ALL( 'CALENDARIO DAX'[Ano-Mes] ),",
+              "        VALUES( 'CALENDARIO DAX'[Ano] )",
+              "    )",
+              "VAR vOrcadoAno=",
+              "IF(",
+              "    ISINSCOPE( usu_vbRH[Descr. Conta Nv.5] ), BLANK() ,",
+              "    CALCULATE(",
+              "        [Total Orçado ANO]",
+              "    )",
+              ")",
+              "VAR vDffAno = CALCULATE( [Valor Geral], FILTER( ALL('CALENDARIO DAX'), 'CALENDARIO DAX'[Ano] = YEAR( vUltimaData ) ) ) - vOrcadoAno",
+              "RETURN",
+              "SWITCH(",
+              "    SELECTEDVALUE( xCalendarioTable[Cod. Periodo] ),",
+              "    1, vMeses,",
+              "    2, vMesesOrcado,",
+              "    3, vDiffMes,",
+              "    4, vOrcadoAno,",
+              "    5, vGeralAno,",
+              "    6, vDffAno)"
             ],
+            "formatString": "0",
             "lineageTag": "329d9652-0a46-49af-9638-85be1be7d3df"
           },
           {
@@ -12117,6 +12176,17 @@
             ],
             "formatString": "0",
             "lineageTag": "46769c71-9758-419a-a6d3-d2eabd6a71de"
+          },
+          {
+            "name": "Orçado Quadro",
+            "displayFolder": "Valor Geral",
+            "expression": [
+              "",
+              "// Mostra o orçamento do quadro de Funcionario",
+              "SUM( TB_OrcadoQuadro[QTD] )"
+            ],
+            "formatString": "0",
+            "lineageTag": "898ae0e5-a1ac-483d-90cf-4b4ce370f649"
           }
         ],
         "partitions": [
@@ -13016,7 +13086,7 @@
               }
             ],
             "dataType": "dateTime",
-            "formatString": "General Date",
+            "formatString": "Short Date",
             "lineageTag": "725ba184-cb68-4ed8-bb21-cb69d5e360bc",
             "sourceColumn": "datadm",
             "summarizeBy": "none"
@@ -13113,6 +13183,32 @@
             "lineageTag": "cf6d9483-edca-44b7-959d-c2d0f1a3b607",
             "sourceColumn": "ID_EmpFil",
             "summarizeBy": "none"
+          },
+          {
+            "name": "ID_numcad",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "19794f5c-e40a-4b69-81e5-e6b51e7485ec",
+            "sourceColumn": "ID_numcad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "numcad+name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5e39f01c-6ee0-4dcb-bf6e-4c7d65dd66ab",
+            "sourceColumn": "numcad+name",
+            "summarizeBy": "none"
           }
         ],
         "lineageTag": "07935b41-60ab-4d90-a306-ed5f37d87679",
@@ -13126,9 +13222,11 @@
                 "let",
                 "    Fonte = Sql.Database(\"192.168.5.13\", \"sapiens\"),",
                 "    dbo_USU_Vbrhcolab = Fonte{[Schema=\"dbo\",Item=\"USU_Vbrhcolab\"]}[Data],",
-                "    #\"Coluna Mesclada Inserida\" = Table.AddColumn(dbo_USU_Vbrhcolab, \"ID_EmpFil\", each Text.Combine({Text.From([numemp], \"pt-BR\"), Text.From([codfil], \"pt-BR\")}, \"_\"), type text)",
+                "    #\"Coluna Mesclada Inserida\" = Table.AddColumn(dbo_USU_Vbrhcolab, \"ID_EmpFil\", each Text.Combine({Text.From([numemp], \"pt-BR\"), Text.From([codfil], \"pt-BR\")}, \"_\"), type text),",
+                "    #\"Coluna Mesclada Inserida1\" = Table.AddColumn(#\"Coluna Mesclada Inserida\", \"ID_numcad\", each Text.Combine({Text.From([numemp], \"pt-BR\"), Text.From([tipcol], \"pt-BR\"), Text.From([numcad], \"pt-BR\")}, \"_\"), type text),",
+                "    #\"Coluna Mesclada Inserida2\" = Table.AddColumn(#\"Coluna Mesclada Inserida1\", \"numcad+name\", each Text.Combine({Text.From([numcad], \"pt-BR\"), [nomfun]}, \" - \"), type text)",
                 "in",
-                "    #\"Coluna Mesclada Inserida\""
+                "    #\"Coluna Mesclada Inserida2\""
               ],
               "type": "m"
             }
@@ -13441,7 +13539,7 @@
         ]
       },
       {
-        "name": "Orçado",
+        "name": "TB_Orcado",
         "annotations": [
           {
             "name": "PBI_NavigationStepName",
@@ -13526,9 +13624,9 @@
         "lineageTag": "6dd72dda-7abe-4c53-a29c-108ca79d2195",
         "partitions": [
           {
-            "name": "Orçado",
+            "name": "TB_Orcado",
             "mode": "import",
-            "queryGroup": "Fatos",
+            "queryGroup": "Orçados",
             "source": {
               "expression": [
                 "let",
@@ -13706,6 +13804,270 @@
                 ""
               ],
               "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TB_Concessao",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "ID_numcad",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "4b8c8013-2200-430f-8b78-354d689af20e",
+            "sourceColumn": "ID_numcad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Inicio_periodo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Short Date",
+            "lineageTag": "2daab41d-a048-45fa-b198-e8a02065920a",
+            "sourceColumn": "Inicio_periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fim_Periodo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Short Date",
+            "lineageTag": "c893ecf9-0ee6-446f-9ac2-73a07f24b2ee",
+            "sourceColumn": "Fim_Periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Limite",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Short Date",
+            "lineageTag": "03499433-8c2f-46ca-8ac2-f0b028e999e4",
+            "sourceColumn": "Limite",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sitper",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "d77276e0-159f-497c-b9b6-98cda4d7503e",
+            "sourceColumn": "sitper",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SitPeriodo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c15d005d-cc5b-49b8-a62d-82c4dd02fccb",
+            "sourceColumn": "SitPeriodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "QtdDias",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "c0c0fa3d-bcef-41f4-9942-404515e55bb5",
+            "sourceColumn": "QtdDias",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "QtdSaldo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "c6476bb5-9248-4db3-a61f-037ed3d92e60",
+            "sourceColumn": "QtdSaldo",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Avos",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3c448809-ceb9-42cd-a07a-0f3f7ff2c804",
+            "sourceColumn": "Avos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avofer",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "80b6bb89-2376-4c3c-b6e2-d48aeb961520",
+            "sourceColumn": "avofer",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "c8db1472-0151-4397-9b85-38b84e286552",
+        "partitions": [
+          {
+            "name": "TB_Concessao",
+            "mode": "import",
+            "queryGroup": "Fatos",
+            "source": {
+              "expression": [
+                "let",
+                "    Fonte = Sql.Database(\"192.168.5.13\", \"vetorh\", [Query=\"select#(lf)#(tab)CONCAT_WS('_',numemp,tipcol,numcad) as ID_numcad,#(lf)#(tab)iniper Inicio_periodo,#(lf)#(tab)fimper Fim_Periodo,#(lf)#(tab)limcon Limite,#(lf)#(tab)sitper sitper,#(lf)#(tab)CASE#(lf)#(tab)#(tab)WHEN sitper = 0  THEN 'Aberto'#(lf)#(tab)#(tab)WHEN sitper = 1  THEN 'Quitado Normal'#(lf)#(tab)#(tab)WHEN sitper = 2  THEN 'Quitado por Rescisão'#(lf)#(tab)#(tab)WHEN sitper = 3  THEN 'Quitado por faltas'#(lf)#(tab)#(tab)WHEN sitper = 4  THEN 'Quitado por afastamento + 180 dias'#(lf)#(tab)#(tab)WHEN sitper = 5  THEN 'Quitado por Licença Remunerada + 30 dias'#(lf)#(tab)#(tab)WHEN sitper = 6  THEN 'Quitado Coletivas, menos de 1 ano, iniciando novo período'#(lf)#(tab)#(tab)WHEN sitper = 7  THEN 'Quitado por Transferência'#(lf)#(tab)#(tab)WHEN sitper = 8  THEN 'Quitado por Indenização (Rotina Específica)'#(lf)#(tab)#(tab)WHEN sitper = 9  THEN 'Gerado por Ajuste'#(lf)#(tab)#(tab)WHEN sitper = 10 THEN 'Quitado p/ Falta de Gozo'#(lf)#(tab)#(tab)WHEN sitper = 11 THEN 'Quitado por perda total do período'#(lf)#(tab)END as SitPeriodo,#(lf)#(tab)qtddir QtdDias,#(lf)#(tab)qtdsld QtdSaldo,#(lf)#(tab)avofer ,#(lf)#(tab)CONCAT_WS('/',avofer,'12') Avos#(lf)#(lf)from vetorh.dbo.r040per #(lf)order by Inicio_periodo asc\", CommandTimeout=#duration(0, 2, 0, 0)])",
+                "in",
+                "    Fonte"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TB_OrcadoQuadro",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "ID_CODEMP",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5a1b524d-5a8d-4b39-90c1-c85fd6b092fe",
+            "sourceColumn": "ID_CODEMP",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MÊS/ANO",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "16876351-48cb-40da-a380-b2a623d0793d",
+            "sourceColumn": "MÊS/ANO",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "QTD",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "4d60024a-7ff0-4e66-9d05-cc287bec0f19",
+            "sourceColumn": "QTD",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "CodConta",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d9a981f9-1fe5-44c3-b396-c975d1327a32",
+            "sourceColumn": "CodConta",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "624d3396-6962-44af-b060-6a97fa3e23fa",
+        "partitions": [
+          {
+            "name": "TB_OrcadoQuadro",
+            "mode": "import",
+            "queryGroup": "Orçados",
+            "source": {
+              "expression": [
+                "let",
+                "    Fonte = Excel.Workbook(File.Contents(\"\\\\192.168.5.17\\setores\\TI\\BI\\Excel\\RH.xlsx\"), null, true),",
+                "    Planilha3_Sheet = Fonte{[Item=\"O_Func_2026\",Kind=\"Sheet\"]}[Data],",
+                "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(Planilha3_Sheet, [PromoteAllScalars=true]),",
+                "    #\"Personalização Adicionada\" = Table.AddColumn(#\"Cabeçalhos Promovidos\", \"CodConta\", each 4),",
+                "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Personalização Adicionada\",{{\"ID_CODEMP\", type text}, {\"MÊS/ANO\", type text}, {\"QTD\", Int64.Type}, {\"CodConta\", type text}})",
+                "in",
+                "    #\"Tipo Alterado\""
+              ],
+              "type": "m"
             }
           }
         ]

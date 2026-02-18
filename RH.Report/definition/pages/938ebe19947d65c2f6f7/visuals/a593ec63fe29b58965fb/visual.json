@@ -7,7 +7,7 @@
     "z": 8000,
     "height": 417.69230769230768,
     "width": 213.07692307692307,
-    "tabOrder": 7000
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "slicer",
@@ -260,20 +260,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "c2dfb7418980607c31d1",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "USU_VBFilial"
-              }
-            },
-            "Property": "Personalizar"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }
